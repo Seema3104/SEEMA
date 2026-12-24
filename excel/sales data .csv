@@ -1,0 +1,1561 @@
+Date,Product,Category,Sales_Rep,City,Units_Sold,Unit_Price,Amount
+2021-01-01,Laptop,Laptop,Priya Patel,Kolkata,1,42730,42730
+2021-01-01,Laptop,Laptop,Rahul Mehta,Jaipur,1,43550,43550
+2021-01-01,Tablet,Tablet,Vikram Rao,Ahmedabad,2,14880,29760
+2021-01-01,Wired Earphones,Headphone,Vikram Rao,Hyderabad,4,730,2920
+2021-01-02,Wired Earphones,Headphone,Priya Patel,Kolkata,3,670,2010
+2021-01-02,Wired Earphones,Headphone,Priya Patel,Delhi,1,650,650
+2021-01-02,Headphones,Headphone,Karan Singh,Pune,4,1660,6640
+2021-01-02,Smartwatch,Wearable,Karan Singh,Hyderabad,3,5660,16980
+2021-01-02,Smartphone,Cell Phone,Aarav Shah,Bengaluru,1,18890,18890
+2021-01-02,Feature Phone,Cell Phone,Priya Patel,Mumbai,3,2570,7710
+2021-01-02,Headphones,Headphone,Rahul Mehta,Jaipur,1,1940,1940
+2021-01-02,Wired Earphones,Headphone,Meera Joshi,Surat,1,680,680
+2021-01-02,Smartwatch,Wearable,Ananya Iyer,Hyderabad,2,5720,11440
+2021-01-02,Power Bank,Accessories,Aarav Shah,Kolkata,1,1210,1210
+2021-01-03,Smartphone,Cell Phone,Ananya Iyer,Hyderabad,1,18050,18050
+2021-01-03,Bluetooth Speaker,Headphone,Neha Desai,Hyderabad,8,2360,18880
+2021-01-03,Bluetooth Speaker,Headphone,Meera Joshi,Pune,6,2530,15180
+2021-01-03,Bluetooth Speaker,Headphone,Aarav Shah,Ahmedabad,2,2740,5480
+2021-01-03,Wired Earphones,Headphone,Meera Joshi,Delhi,3,770,2310
+2021-01-04,Wired Earphones,Headphone,Vikram Rao,Hyderabad,2,720,1440
+2021-01-04,Headphones,Headphone,Aarav Shah,Bengaluru,1,1870,1870
+2021-01-05,Smartphone,Cell Phone,Priya Patel,Bengaluru,3,16670,50010
+2021-01-05,Laptop,Laptop,Vikram Rao,Pune,5,43980,219900
+2021-01-05,Laptop,Laptop,Neha Desai,Kolkata,6,40480,242880
+2021-01-05,Headphones,Headphone,Rahul Mehta,Surat,1,1710,1710
+2021-01-05,Laptop,Laptop,Vikram Rao,Hyderabad,8,44890,359120
+2021-01-06,Wired Earphones,Headphone,Vikram Rao,Surat,2,690,1380
+2021-01-06,Headphones,Headphone,Neha Desai,Hyderabad,2,1780,3560
+2021-01-07,Tablet,Tablet,Ananya Iyer,Kolkata,4,14070,56280
+2021-01-07,Laptop,Laptop,Aarav Shah,Jaipur,4,41560,166240
+2021-01-07,Smartphone,Cell Phone,Meera Joshi,Chennai,4,16580,66320
+2021-01-07,Smartphone,Cell Phone,Karan Singh,Kolkata,3,18640,55920
+2021-01-07,Smartwatch,Wearable,Meera Joshi,Kolkata,6,5710,34260
+2021-01-07,Headphones,Headphone,Aarav Shah,Pune,5,1810,9050
+2021-01-07,Smartwatch,Wearable,Rahul Mehta,Hyderabad,3,5250,15750
+2021-01-07,Gaming Laptop,Laptop,Meera Joshi,Delhi,3,62260,186780
+2021-01-07,Smartphone,Cell Phone,Ananya Iyer,Ahmedabad,1,19200,19200
+2021-01-08,Tablet,Tablet,Aarav Shah,Chennai,8,16020,128160
+2021-01-08,Power Bank,Accessories,Rahul Mehta,Jaipur,4,1170,4680
+2021-01-08,Gaming Laptop,Laptop,Vikram Rao,Pune,3,66800,200400
+2021-01-08,Wired Earphones,Headphone,Neha Desai,Kolkata,3,720,2160
+2021-01-08,Headphones,Headphone,Vikram Rao,Surat,2,1740,3480
+2021-01-09,Feature Phone,Cell Phone,Aarav Shah,Ahmedabad,2,2620,5240
+2021-01-10,Headphones,Headphone,Ananya Iyer,Delhi,1,1800,1800
+2021-01-10,Tablet,Tablet,Ananya Iyer,Jaipur,3,16370,49110
+2021-01-10,Power Bank,Accessories,Meera Joshi,Mumbai,4,1240,4960
+2021-01-10,Bluetooth Speaker,Headphone,Neha Desai,Bengaluru,1,2600,2600
+2021-01-10,Headphones,Headphone,Vikram Rao,Chennai,3,1780,5340
+2021-01-10,Headphones,Headphone,Meera Joshi,Chennai,3,1870,5610
+2021-01-10,Gaming Laptop,Laptop,Ananya Iyer,Pune,3,64460,193380
+2021-01-11,Bluetooth Speaker,Headphone,Priya Patel,Mumbai,4,2700,10800
+2021-01-11,Wired Earphones,Headphone,Aarav Shah,Hyderabad,5,720,3600
+2021-01-11,Smartwatch,Wearable,Meera Joshi,Jaipur,2,5640,11280
+2021-01-12,Smartwatch,Wearable,Vikram Rao,Ahmedabad,2,5600,11200
+2021-01-12,Laptop,Laptop,Karan Singh,Jaipur,1,41960,41960
+2021-01-12,Tablet,Tablet,Vikram Rao,Hyderabad,6,14030,84180
+2021-01-12,Smartphone,Cell Phone,Priya Patel,Kolkata,6,16710,100260
+2021-01-12,Headphones,Headphone,Priya Patel,Jaipur,8,1790,14320
+2021-01-13,Smartphone,Cell Phone,Vikram Rao,Hyderabad,1,18790,18790
+2021-01-13,Gaming Laptop,Laptop,Rahul Mehta,Jaipur,4,61820,247280
+2021-01-13,Laptop,Laptop,Vikram Rao,Ahmedabad,1,44030,44030
+2021-01-13,Laptop,Laptop,Karan Singh,Chennai,6,42030,252180
+2021-01-13,Smartphone,Cell Phone,Priya Patel,Pune,5,16570,82850
+2021-01-13,Power Bank,Accessories,Meera Joshi,Jaipur,10,1290,12900
+2021-01-13,Wired Earphones,Headphone,Meera Joshi,Delhi,4,750,3000
+2021-01-13,Wired Earphones,Headphone,Karan Singh,Jaipur,2,710,1420
+2021-01-13,Headphones,Headphone,Vikram Rao,Surat,3,1830,5490
+2021-01-14,Wired Earphones,Headphone,Priya Patel,Surat,1,760,760
+2021-01-14,Smartphone,Cell Phone,Vikram Rao,Mumbai,2,18320,36640
+2021-01-15,Wired Earphones,Headphone,Priya Patel,Chennai,2,760,1520
+2021-01-15,Laptop,Laptop,Priya Patel,Jaipur,4,43320,173280
+2021-01-15,Smartwatch,Wearable,Aarav Shah,Chennai,10,5240,52400
+2021-01-16,Laptop,Laptop,Rahul Mehta,Ahmedabad,8,46020,368160
+2021-01-16,Power Bank,Accessories,Rahul Mehta,Jaipur,3,1300,3900
+2021-01-16,Headphones,Headphone,Meera Joshi,Kolkata,2,1890,3780
+2021-01-16,Feature Phone,Cell Phone,Priya Patel,Bengaluru,1,2550,2550
+2021-01-16,Laptop,Laptop,Vikram Rao,Delhi,1,42820,42820
+2021-01-16,Wired Earphones,Headphone,Meera Joshi,Pune,2,690,1380
+2021-01-16,Bluetooth Speaker,Headphone,Ananya Iyer,Hyderabad,10,2400,24000
+2021-01-17,Smartphone,Cell Phone,Neha Desai,Hyderabad,1,17540,17540
+2021-01-18,Laptop,Laptop,Ananya Iyer,Hyderabad,4,44180,176720
+2021-01-18,Headphones,Headphone,Ananya Iyer,Ahmedabad,1,1780,1780
+2021-01-18,Headphones,Headphone,Ananya Iyer,Mumbai,5,1740,8700
+2021-01-18,Headphones,Headphone,Meera Joshi,Jaipur,3,1810,5430
+2021-01-20,Headphones,Headphone,Aarav Shah,Mumbai,8,1700,13600
+2021-01-20,Tablet,Tablet,Aarav Shah,Surat,1,15940,15940
+2021-01-20,Gaming Laptop,Laptop,Ananya Iyer,Hyderabad,3,65120,195360
+2021-01-20,Power Bank,Accessories,Priya Patel,Kolkata,2,1200,2400
+2021-01-20,Tablet,Tablet,Priya Patel,Bengaluru,2,14500,29000
+2021-01-20,Power Bank,Accessories,Aarav Shah,Ahmedabad,4,1150,4600
+2021-01-21,Bluetooth Speaker,Headphone,Rahul Mehta,Hyderabad,1,2380,2380
+2021-01-21,Gaming Laptop,Laptop,Priya Patel,Chennai,1,61970,61970
+2021-01-21,Laptop,Laptop,Neha Desai,Mumbai,1,45490,45490
+2021-01-21,Gaming Laptop,Laptop,Neha Desai,Chennai,3,67730,203190
+2021-01-21,Power Bank,Accessories,Ananya Iyer,Mumbai,2,1320,2640
+2021-01-21,Tablet,Tablet,Karan Singh,Chennai,4,16380,65520
+2021-01-22,Headphones,Headphone,Rahul Mehta,Bengaluru,2,1780,3560
+2021-01-22,Smartphone,Cell Phone,Priya Patel,Delhi,3,18500,55500
+2021-01-22,Smartphone,Cell Phone,Ananya Iyer,Hyderabad,3,18620,55860
+2021-01-22,Headphones,Headphone,Karan Singh,Chennai,1,1940,1940
+2021-01-22,Tablet,Tablet,Vikram Rao,Kolkata,2,14000,28000
+2021-01-23,Wired Earphones,Headphone,Vikram Rao,Pune,5,760,3800
+2021-01-23,Wired Earphones,Headphone,Meera Joshi,Surat,3,740,2220
+2021-01-24,Feature Phone,Cell Phone,Vikram Rao,Jaipur,2,2710,5420
+2021-01-24,Wired Earphones,Headphone,Neha Desai,Pune,6,740,4440
+2021-01-25,Headphones,Headphone,Rahul Mehta,Bengaluru,8,1970,15760
+2021-01-25,Tablet,Tablet,Vikram Rao,Pune,2,16370,32740
+2021-01-25,Laptop,Laptop,Priya Patel,Pune,10,40220,402200
+2021-01-25,Power Bank,Accessories,Karan Singh,Surat,1,1180,1180
+2021-01-25,Smartphone,Cell Phone,Karan Singh,Jaipur,5,18610,93050
+2021-01-25,Power Bank,Accessories,Neha Desai,Pune,1,1220,1220
+2021-01-25,Gaming Laptop,Laptop,Priya Patel,Mumbai,1,67880,67880
+2021-01-26,Headphones,Headphone,Aarav Shah,Surat,4,1860,7440
+2021-01-26,Bluetooth Speaker,Headphone,Meera Joshi,Kolkata,1,2410,2410
+2021-01-26,Bluetooth Speaker,Headphone,Vikram Rao,Kolkata,5,2340,11700
+2021-01-26,Smartphone,Cell Phone,Ananya Iyer,Jaipur,1,19040,19040
+2021-01-27,Wired Earphones,Headphone,Neha Desai,Mumbai,3,770,2310
+2021-01-27,Power Bank,Accessories,Priya Patel,Pune,3,1300,3900
+2021-01-27,Smartphone,Cell Phone,Ananya Iyer,Delhi,8,18610,148880
+2021-01-27,Tablet,Tablet,Rahul Mehta,Ahmedabad,5,14420,72100
+2021-01-27,Tablet,Tablet,Ananya Iyer,Chennai,8,14890,119120
+2021-01-28,Headphones,Headphone,Aarav Shah,Bengaluru,1,1920,1920
+2021-01-28,Tablet,Tablet,Neha Desai,Bengaluru,4,16150,64600
+2021-01-28,Smartwatch,Wearable,Vikram Rao,Pune,2,5430,10860
+2021-01-28,Power Bank,Accessories,Ananya Iyer,Jaipur,3,1310,3930
+2021-01-28,Smartphone,Cell Phone,Vikram Rao,Bengaluru,3,17170,51510
+2021-01-28,Bluetooth Speaker,Headphone,Rahul Mehta,Surat,5,2600,13000
+2021-01-28,Gaming Laptop,Laptop,Aarav Shah,Mumbai,2,64700,129400
+2021-01-28,Gaming Laptop,Laptop,Vikram Rao,Mumbai,8,65360,522880
+2021-01-28,Smartphone,Cell Phone,Priya Patel,Jaipur,10,17300,173000
+2021-01-29,Headphones,Headphone,Aarav Shah,Surat,4,1800,7200
+2021-01-29,Smartwatch,Wearable,Vikram Rao,Surat,4,5460,21840
+2021-01-29,Power Bank,Accessories,Ananya Iyer,Ahmedabad,5,1320,6600
+2021-01-29,Smartphone,Cell Phone,Ananya Iyer,Kolkata,4,17930,71720
+2021-01-29,Bluetooth Speaker,Headphone,Karan Singh,Delhi,2,2330,4660
+2021-01-29,Laptop,Laptop,Aarav Shah,Delhi,6,40650,243900
+2021-01-29,Bluetooth Speaker,Headphone,Meera Joshi,Mumbai,5,2350,11750
+2021-01-30,Headphones,Headphone,Karan Singh,Delhi,10,1690,16900
+2021-01-30,Headphones,Headphone,Vikram Rao,Chennai,10,1810,18100
+2021-01-30,Smartphone,Cell Phone,Karan Singh,Jaipur,1,17050,17050
+2021-01-31,Headphones,Headphone,Rahul Mehta,Chennai,2,1970,3940
+2021-01-31,Headphones,Headphone,Aarav Shah,Ahmedabad,2,1760,3520
+2021-01-31,Smartphone,Cell Phone,Rahul Mehta,Chennai,4,18000,72000
+2021-01-31,Laptop,Laptop,Neha Desai,Mumbai,1,43610,43610
+2021-01-31,Tablet,Tablet,Ananya Iyer,Mumbai,4,15250,61000
+2021-02-01,Wired Earphones,Headphone,Aarav Shah,Chennai,4,650,2600
+2021-02-01,Tablet,Tablet,Karan Singh,Pune,5,14630,73150
+2021-02-01,Smartwatch,Wearable,Ananya Iyer,Chennai,4,5340,21360
+2021-02-02,Smartwatch,Wearable,Priya Patel,Chennai,8,5860,46880
+2021-02-02,Smartphone,Cell Phone,Ananya Iyer,Delhi,2,16770,33540
+2021-02-02,Smartphone,Cell Phone,Neha Desai,Surat,2,17090,34180
+2021-02-02,Smartwatch,Wearable,Ananya Iyer,Mumbai,4,5300,21200
+2021-02-03,Tablet,Tablet,Vikram Rao,Hyderabad,3,14710,44130
+2021-02-03,Laptop,Laptop,Aarav Shah,Delhi,4,41820,167280
+2021-02-03,Smartwatch,Wearable,Aarav Shah,Pune,1,5630,5630
+2021-02-03,Smartwatch,Wearable,Neha Desai,Jaipur,6,5660,33960
+2021-02-03,Smartphone,Cell Phone,Meera Joshi,Ahmedabad,3,16600,49800
+2021-02-03,Headphones,Headphone,Vikram Rao,Jaipur,1,1690,1690
+2021-02-04,Feature Phone,Cell Phone,Aarav Shah,Kolkata,8,2380,19040
+2021-02-05,Wired Earphones,Headphone,Aarav Shah,Chennai,1,750,750
+2021-02-06,Feature Phone,Cell Phone,Vikram Rao,Kolkata,5,2630,13150
+2021-02-06,Bluetooth Speaker,Headphone,Karan Singh,Mumbai,3,2590,7770
+2021-02-07,Smartwatch,Wearable,Aarav Shah,Chennai,6,5820,34920
+2021-02-07,Wired Earphones,Headphone,Rahul Mehta,Chennai,5,710,3550
+2021-02-07,Laptop,Laptop,Karan Singh,Delhi,1,42220,42220
+2021-02-07,Feature Phone,Cell Phone,Meera Joshi,Pune,2,2410,4820
+2021-02-07,Laptop,Laptop,Aarav Shah,Surat,5,43220,216100
+2021-02-08,Laptop,Laptop,Karan Singh,Mumbai,5,40370,201850
+2021-02-08,Tablet,Tablet,Aarav Shah,Delhi,2,15850,31700
+2021-02-08,Smartphone,Cell Phone,Aarav Shah,Bengaluru,3,17590,52770
+2021-02-08,Headphones,Headphone,Aarav Shah,Surat,4,1770,7080
+2021-02-09,Power Bank,Accessories,Aarav Shah,Pune,6,1280,7680
+2021-02-09,Gaming Laptop,Laptop,Ananya Iyer,Chennai,1,66430,66430
+2021-02-09,Smartwatch,Wearable,Vikram Rao,Bengaluru,1,5580,5580
+2021-02-09,Smartwatch,Wearable,Vikram Rao,Ahmedabad,2,5680,11360
+2021-02-10,Smartphone,Cell Phone,Priya Patel,Chennai,6,19720,118320
+2021-02-10,Smartphone,Cell Phone,Vikram Rao,Ahmedabad,10,18530,185300
+2021-02-11,Laptop,Laptop,Neha Desai,Ahmedabad,4,44840,179360
+2021-02-11,Power Bank,Accessories,Ananya Iyer,Bengaluru,4,1180,4720
+2021-02-11,Laptop,Laptop,Karan Singh,Bengaluru,6,40100,240600
+2021-02-12,Bluetooth Speaker,Headphone,Aarav Shah,Jaipur,10,2400,24000
+2021-02-12,Smartphone,Cell Phone,Aarav Shah,Pune,2,17530,35060
+2021-02-12,Wired Earphones,Headphone,Ananya Iyer,Bengaluru,2,740,1480
+2021-02-13,Power Bank,Accessories,Meera Joshi,Kolkata,2,1190,2380
+2021-02-13,Headphones,Headphone,Rahul Mehta,Ahmedabad,3,1770,5310
+2021-02-13,Feature Phone,Cell Phone,Vikram Rao,Chennai,1,2390,2390
+2021-02-13,Smartwatch,Wearable,Meera Joshi,Ahmedabad,4,5100,20400
+2021-02-13,Smartphone,Cell Phone,Aarav Shah,Surat,3,16870,50610
+2021-02-13,Laptop,Laptop,Rahul Mehta,Delhi,4,45100,180400
+2021-02-14,Wired Earphones,Headphone,Priya Patel,Delhi,1,710,710
+2021-02-14,Smartphone,Cell Phone,Ananya Iyer,Bengaluru,1,17780,17780
+2021-02-14,Headphones,Headphone,Neha Desai,Surat,10,1830,18300
+2021-02-14,Gaming Laptop,Laptop,Aarav Shah,Chennai,4,62490,249960
+2021-02-15,Feature Phone,Cell Phone,Aarav Shah,Ahmedabad,1,2600,2600
+2021-02-15,Tablet,Tablet,Rahul Mehta,Hyderabad,4,14240,56960
+2021-02-15,Smartphone,Cell Phone,Rahul Mehta,Pune,1,18270,18270
+2021-02-16,Headphones,Headphone,Rahul Mehta,Chennai,2,1820,3640
+2021-02-16,Smartphone,Cell Phone,Vikram Rao,Hyderabad,2,18000,36000
+2021-02-16,Gaming Laptop,Laptop,Aarav Shah,Bengaluru,2,60870,121740
+2021-02-16,Bluetooth Speaker,Headphone,Rahul Mehta,Bengaluru,2,2360,4720
+2021-02-16,Bluetooth Speaker,Headphone,Karan Singh,Jaipur,2,2500,5000
+2021-02-16,Tablet,Tablet,Vikram Rao,Jaipur,2,14340,28680
+2021-02-16,Headphones,Headphone,Karan Singh,Hyderabad,2,1670,3340
+2021-02-16,Smartphone,Cell Phone,Karan Singh,Hyderabad,4,19100,76400
+2021-02-16,Bluetooth Speaker,Headphone,Karan Singh,Bengaluru,4,2450,9800
+2021-02-16,Smartwatch,Wearable,Rahul Mehta,Jaipur,1,5060,5060
+2021-02-16,Bluetooth Speaker,Headphone,Ananya Iyer,Pune,8,2580,20640
+2021-02-17,Wired Earphones,Headphone,Meera Joshi,Delhi,4,700,2800
+2021-02-17,Bluetooth Speaker,Headphone,Priya Patel,Kolkata,4,2310,9240
+2021-02-17,Wired Earphones,Headphone,Vikram Rao,Surat,4,680,2720
+2021-02-17,Tablet,Tablet,Vikram Rao,Kolkata,3,14260,42780
+2021-02-17,Laptop,Laptop,Aarav Shah,Mumbai,1,43680,43680
+2021-02-17,Bluetooth Speaker,Headphone,Karan Singh,Ahmedabad,6,2640,15840
+2021-02-17,Smartphone,Cell Phone,Vikram Rao,Ahmedabad,3,17070,51210
+2021-02-17,Gaming Laptop,Laptop,Aarav Shah,Kolkata,2,66230,132460
+2021-02-18,Tablet,Tablet,Ananya Iyer,Hyderabad,3,15110,45330
+2021-02-18,Tablet,Tablet,Aarav Shah,Surat,6,14870,89220
+2021-02-18,Bluetooth Speaker,Headphone,Karan Singh,Surat,2,2630,5260
+2021-02-18,Smartphone,Cell Phone,Neha Desai,Bengaluru,2,17770,35540
+2021-02-18,Smartphone,Cell Phone,Neha Desai,Bengaluru,2,17230,34460
+2021-02-18,Smartphone,Cell Phone,Ananya Iyer,Hyderabad,6,17050,102300
+2021-02-18,Tablet,Tablet,Karan Singh,Ahmedabad,2,14390,28780
+2021-02-19,Headphones,Headphone,Aarav Shah,Delhi,3,1950,5850
+2021-02-19,Bluetooth Speaker,Headphone,Ananya Iyer,Kolkata,1,2510,2510
+2021-02-20,Smartwatch,Wearable,Ananya Iyer,Jaipur,3,5560,16680
+2021-02-20,Wired Earphones,Headphone,Karan Singh,Chennai,8,720,5760
+2021-02-20,Gaming Laptop,Laptop,Priya Patel,Mumbai,2,70640,141280
+2021-02-20,Laptop,Laptop,Meera Joshi,Chennai,6,43280,259680
+2021-02-20,Headphones,Headphone,Rahul Mehta,Ahmedabad,8,1880,15040
+2021-02-21,Feature Phone,Cell Phone,Neha Desai,Chennai,2,2740,5480
+2021-02-21,Gaming Laptop,Laptop,Ananya Iyer,Kolkata,10,66170,661700
+2021-02-22,Smartphone,Cell Phone,Rahul Mehta,Pune,3,17230,51690
+2021-02-22,Headphones,Headphone,Neha Desai,Delhi,4,1670,6680
+2021-02-22,Smartphone,Cell Phone,Meera Joshi,Hyderabad,2,18870,37740
+2021-02-22,Bluetooth Speaker,Headphone,Neha Desai,Kolkata,8,2340,18720
+2021-02-22,Laptop,Laptop,Karan Singh,Bengaluru,1,45650,45650
+2021-02-23,Smartwatch,Wearable,Neha Desai,Bengaluru,3,5870,17610
+2021-02-23,Tablet,Tablet,Ananya Iyer,Pune,1,14920,14920
+2021-02-23,Headphones,Headphone,Meera Joshi,Hyderabad,4,1880,7520
+2021-02-23,Smartphone,Cell Phone,Meera Joshi,Surat,8,17900,143200
+2021-02-23,Headphones,Headphone,Ananya Iyer,Pune,4,1700,6800
+2021-02-23,Laptop,Laptop,Karan Singh,Surat,3,42640,127920
+2021-02-24,Gaming Laptop,Laptop,Meera Joshi,Ahmedabad,2,64750,129500
+2021-02-25,Headphones,Headphone,Neha Desai,Jaipur,4,1770,7080
+2021-02-25,Headphones,Headphone,Ananya Iyer,Bengaluru,5,1710,8550
+2021-02-25,Smartphone,Cell Phone,Karan Singh,Surat,2,17380,34760
+2021-02-25,Tablet,Tablet,Vikram Rao,Surat,3,15800,47400
+2021-02-25,Smartphone,Cell Phone,Rahul Mehta,Jaipur,1,16740,16740
+2021-02-25,Headphones,Headphone,Ananya Iyer,Hyderabad,3,1930,5790
+2021-02-26,Laptop,Laptop,Vikram Rao,Bengaluru,4,41330,165320
+2021-02-26,Bluetooth Speaker,Headphone,Priya Patel,Surat,1,2600,2600
+2021-02-26,Headphones,Headphone,Meera Joshi,Delhi,5,1900,9500
+2021-02-27,Smartphone,Cell Phone,Rahul Mehta,Hyderabad,5,18030,90150
+2021-02-27,Smartwatch,Wearable,Rahul Mehta,Jaipur,3,5200,15600
+2021-02-27,Feature Phone,Cell Phone,Vikram Rao,Bengaluru,2,2430,4860
+2021-02-28,Gaming Laptop,Laptop,Aarav Shah,Delhi,4,67690,270760
+2021-03-01,Wired Earphones,Headphone,Neha Desai,Pune,2,750,1500
+2021-03-02,Smartwatch,Wearable,Neha Desai,Chennai,5,6010,30050
+2021-03-03,Headphones,Headphone,Rahul Mehta,Bengaluru,2,1690,3380
+2021-03-03,Laptop,Laptop,Karan Singh,Bengaluru,1,38790,38790
+2021-03-03,Smartphone,Cell Phone,Vikram Rao,Surat,1,19710,19710
+2021-03-03,Power Bank,Accessories,Vikram Rao,Surat,8,1110,8880
+2021-03-03,Power Bank,Accessories,Aarav Shah,Mumbai,3,1260,3780
+2021-03-03,Tablet,Tablet,Ananya Iyer,Jaipur,4,15950,63800
+2021-03-04,Smartwatch,Wearable,Aarav Shah,Chennai,1,6000,6000
+2021-03-04,Bluetooth Speaker,Headphone,Ananya Iyer,Ahmedabad,3,2600,7800
+2021-03-04,Gaming Laptop,Laptop,Meera Joshi,Ahmedabad,4,68060,272240
+2021-03-04,Tablet,Tablet,Neha Desai,Jaipur,1,14700,14700
+2021-03-04,Feature Phone,Cell Phone,Vikram Rao,Mumbai,5,2600,13000
+2021-03-04,Tablet,Tablet,Neha Desai,Pune,4,15520,62080
+2021-03-04,Power Bank,Accessories,Vikram Rao,Kolkata,1,1190,1190
+2021-03-05,Wired Earphones,Headphone,Rahul Mehta,Pune,3,670,2010
+2021-03-05,Tablet,Tablet,Priya Patel,Jaipur,10,14170,141700
+2021-03-06,Smartphone,Cell Phone,Meera Joshi,Chennai,5,19410,97050
+2021-03-06,Tablet,Tablet,Ananya Iyer,Ahmedabad,2,14940,29880
+2021-03-06,Smartphone,Cell Phone,Neha Desai,Pune,2,18870,37740
+2021-03-06,Smartphone,Cell Phone,Neha Desai,Pune,2,19630,39260
+2021-03-06,Feature Phone,Cell Phone,Aarav Shah,Delhi,3,2730,8190
+2021-03-06,Power Bank,Accessories,Aarav Shah,Surat,3,1270,3810
+2021-03-06,Smartphone,Cell Phone,Priya Patel,Ahmedabad,1,17890,17890
+2021-03-06,Feature Phone,Cell Phone,Aarav Shah,Ahmedabad,6,2430,14580
+2021-03-07,Headphones,Headphone,Rahul Mehta,Mumbai,1,1790,1790
+2021-03-07,Laptop,Laptop,Meera Joshi,Ahmedabad,1,45210,45210
+2021-03-08,Bluetooth Speaker,Headphone,Priya Patel,Kolkata,3,2710,8130
+2021-03-08,Smartwatch,Wearable,Aarav Shah,Mumbai,3,5730,17190
+2021-03-08,Wired Earphones,Headphone,Karan Singh,Mumbai,3,740,2220
+2021-03-08,Smartphone,Cell Phone,Meera Joshi,Chennai,3,18900,56700
+2021-03-09,Wired Earphones,Headphone,Aarav Shah,Pune,10,670,6700
+2021-03-09,Wired Earphones,Headphone,Vikram Rao,Surat,1,690,690
+2021-03-09,Wired Earphones,Headphone,Neha Desai,Bengaluru,2,680,1360
+2021-03-10,Smartwatch,Wearable,Karan Singh,Jaipur,3,5850,17550
+2021-03-10,Wired Earphones,Headphone,Karan Singh,Pune,2,700,1400
+2021-03-10,Feature Phone,Cell Phone,Priya Patel,Surat,2,2330,4660
+2021-03-10,Laptop,Laptop,Aarav Shah,Mumbai,2,44890,89780
+2021-03-10,Laptop,Laptop,Rahul Mehta,Mumbai,2,40260,80520
+2021-03-10,Tablet,Tablet,Meera Joshi,Kolkata,5,16440,82200
+2021-03-10,Smartphone,Cell Phone,Neha Desai,Surat,3,17380,52140
+2021-03-10,Feature Phone,Cell Phone,Aarav Shah,Bengaluru,5,2500,12500
+2021-03-10,Smartwatch,Wearable,Neha Desai,Chennai,5,6030,30150
+2021-03-11,Bluetooth Speaker,Headphone,Meera Joshi,Delhi,2,2370,4740
+2021-03-11,Power Bank,Accessories,Neha Desai,Delhi,10,1270,12700
+2021-03-11,Feature Phone,Cell Phone,Aarav Shah,Hyderabad,3,2420,7260
+2021-03-11,Tablet,Tablet,Priya Patel,Bengaluru,3,15100,45300
+2021-03-13,Wired Earphones,Headphone,Neha Desai,Surat,4,720,2880
+2021-03-13,Smartphone,Cell Phone,Vikram Rao,Ahmedabad,3,16690,50070
+2021-03-13,Smartphone,Cell Phone,Ananya Iyer,Mumbai,6,17350,104100
+2021-03-14,Headphones,Headphone,Rahul Mehta,Delhi,4,1750,7000
+2021-03-14,Wired Earphones,Headphone,Neha Desai,Chennai,4,670,2680
+2021-03-14,Smartwatch,Wearable,Neha Desai,Jaipur,6,5600,33600
+2021-03-14,Laptop,Laptop,Karan Singh,Ahmedabad,1,46110,46110
+2021-03-14,Laptop,Laptop,Meera Joshi,Pune,6,42420,254520
+2021-03-15,Tablet,Tablet,Neha Desai,Pune,6,15430,92580
+2021-03-15,Wired Earphones,Headphone,Karan Singh,Surat,2,660,1320
+2021-03-15,Wired Earphones,Headphone,Ananya Iyer,Jaipur,6,660,3960
+2021-03-15,Tablet,Tablet,Ananya Iyer,Hyderabad,5,16320,81600
+2021-03-15,Laptop,Laptop,Karan Singh,Surat,5,42530,212650
+2021-03-16,Laptop,Laptop,Karan Singh,Hyderabad,2,39370,78740
+2021-03-16,Power Bank,Accessories,Neha Desai,Hyderabad,6,1230,7380
+2021-03-16,Headphones,Headphone,Priya Patel,Mumbai,3,1790,5370
+2021-03-16,Laptop,Laptop,Vikram Rao,Hyderabad,1,43600,43600
+2021-03-17,Laptop,Laptop,Vikram Rao,Chennai,3,41190,123570
+2021-03-17,Headphones,Headphone,Karan Singh,Delhi,6,1880,11280
+2021-03-18,Wired Earphones,Headphone,Ananya Iyer,Chennai,1,660,660
+2021-03-18,Wired Earphones,Headphone,Rahul Mehta,Mumbai,4,650,2600
+2021-03-18,Wired Earphones,Headphone,Neha Desai,Surat,1,690,690
+2021-03-19,Smartphone,Cell Phone,Vikram Rao,Hyderabad,1,19260,19260
+2021-03-19,Wired Earphones,Headphone,Vikram Rao,Pune,1,770,770
+2021-03-19,Headphones,Headphone,Rahul Mehta,Chennai,4,1690,6760
+2021-03-19,Gaming Laptop,Laptop,Neha Desai,Jaipur,1,59920,59920
+2021-03-19,Wired Earphones,Headphone,Meera Joshi,Delhi,4,750,3000
+2021-03-19,Power Bank,Accessories,Aarav Shah,Ahmedabad,6,1160,6960
+2021-03-20,Gaming Laptop,Laptop,Neha Desai,Bengaluru,3,65720,197160
+2021-03-20,Wired Earphones,Headphone,Priya Patel,Chennai,4,710,2840
+2021-03-20,Bluetooth Speaker,Headphone,Rahul Mehta,Jaipur,6,2400,14400
+2021-03-20,Wired Earphones,Headphone,Priya Patel,Kolkata,4,720,2880
+2021-03-20,Smartphone,Cell Phone,Aarav Shah,Chennai,6,18620,111720
+2021-03-21,Gaming Laptop,Laptop,Ananya Iyer,Hyderabad,1,66480,66480
+2021-03-21,Laptop,Laptop,Priya Patel,Ahmedabad,1,44990,44990
+2021-03-22,Wired Earphones,Headphone,Rahul Mehta,Ahmedabad,2,680,1360
+2021-03-23,Headphones,Headphone,Vikram Rao,Delhi,4,1970,7880
+2021-03-23,Headphones,Headphone,Aarav Shah,Jaipur,1,1950,1950
+2021-03-23,Headphones,Headphone,Neha Desai,Jaipur,6,1800,10800
+2021-03-23,Headphones,Headphone,Vikram Rao,Jaipur,4,1920,7680
+2021-03-23,Smartphone,Cell Phone,Neha Desai,Delhi,6,19740,118440
+2021-03-23,Laptop,Laptop,Vikram Rao,Delhi,2,42090,84180
+2021-03-24,Wired Earphones,Headphone,Aarav Shah,Delhi,5,720,3600
+2021-03-24,Headphones,Headphone,Ananya Iyer,Jaipur,2,1680,3360
+2021-03-24,Smartphone,Cell Phone,Karan Singh,Hyderabad,3,18580,55740
+2021-03-25,Laptop,Laptop,Rahul Mehta,Mumbai,3,43900,131700
+2021-03-25,Smartphone,Cell Phone,Neha Desai,Jaipur,4,19580,78320
+2021-03-25,Smartphone,Cell Phone,Aarav Shah,Pune,2,18780,37560
+2021-03-25,Bluetooth Speaker,Headphone,Karan Singh,Mumbai,5,2670,13350
+2021-03-26,Tablet,Tablet,Karan Singh,Bengaluru,1,15030,15030
+2021-03-26,Headphones,Headphone,Meera Joshi,Chennai,5,1840,9200
+2021-03-26,Feature Phone,Cell Phone,Vikram Rao,Bengaluru,2,2390,4780
+2021-03-26,Wired Earphones,Headphone,Priya Patel,Delhi,10,660,6600
+2021-03-27,Smartphone,Cell Phone,Ananya Iyer,Mumbai,1,17450,17450
+2021-03-27,Smartphone,Cell Phone,Priya Patel,Chennai,10,18360,183600
+2021-03-27,Smartphone,Cell Phone,Neha Desai,Mumbai,1,17240,17240
+2021-03-27,Smartwatch,Wearable,Aarav Shah,Kolkata,6,5390,32340
+2021-03-27,Wired Earphones,Headphone,Neha Desai,Kolkata,2,730,1460
+2021-03-27,Bluetooth Speaker,Headphone,Priya Patel,Surat,5,2550,12750
+2021-03-28,Gaming Laptop,Laptop,Priya Patel,Mumbai,4,70440,281760
+2021-03-28,Headphones,Headphone,Aarav Shah,Ahmedabad,10,1960,19600
+2021-03-28,Smartphone,Cell Phone,Priya Patel,Hyderabad,5,18840,94200
+2021-03-28,Gaming Laptop,Laptop,Ananya Iyer,Chennai,5,61070,305350
+2021-03-28,Wired Earphones,Headphone,Vikram Rao,Kolkata,1,740,740
+2021-03-29,Smartphone,Cell Phone,Neha Desai,Ahmedabad,2,18080,36160
+2021-03-29,Headphones,Headphone,Rahul Mehta,Kolkata,2,1730,3460
+2021-03-30,Power Bank,Accessories,Neha Desai,Bengaluru,2,1290,2580
+2021-03-30,Laptop,Laptop,Priya Patel,Kolkata,4,41220,164880
+2021-03-30,Wired Earphones,Headphone,Rahul Mehta,Mumbai,1,730,730
+2021-03-30,Bluetooth Speaker,Headphone,Vikram Rao,Mumbai,1,2550,2550
+2021-03-30,Power Bank,Accessories,Ananya Iyer,Bengaluru,1,1110,1110
+2021-03-30,Headphones,Headphone,Meera Joshi,Mumbai,2,1720,3440
+2021-03-30,Headphones,Headphone,Aarav Shah,Hyderabad,8,1850,14800
+2021-03-31,Laptop,Laptop,Meera Joshi,Surat,4,41180,164720
+2021-03-31,Smartwatch,Wearable,Vikram Rao,Chennai,1,5920,5920
+2021-03-31,Laptop,Laptop,Meera Joshi,Pune,1,38680,38680
+2021-03-31,Headphones,Headphone,Ananya Iyer,Chennai,5,1830,9150
+2021-03-31,Power Bank,Accessories,Meera Joshi,Pune,5,1260,6300
+2021-04-01,Smartphone,Cell Phone,Aarav Shah,Ahmedabad,1,17900,17900
+2021-04-02,Smartwatch,Wearable,Aarav Shah,Mumbai,3,5400,16200
+2021-04-02,Smartphone,Cell Phone,Priya Patel,Hyderabad,2,19220,38440
+2021-04-02,Smartwatch,Wearable,Karan Singh,Kolkata,5,5540,27700
+2021-04-03,Headphones,Headphone,Neha Desai,Pune,1,1750,1750
+2021-04-03,Smartphone,Cell Phone,Vikram Rao,Bengaluru,5,19430,97150
+2021-04-03,Smartphone,Cell Phone,Vikram Rao,Kolkata,10,18020,180200
+2021-04-03,Feature Phone,Cell Phone,Ananya Iyer,Ahmedabad,5,2350,11750
+2021-04-03,Gaming Laptop,Laptop,Rahul Mehta,Ahmedabad,3,63110,189330
+2021-04-04,Headphones,Headphone,Ananya Iyer,Surat,2,1730,3460
+2021-04-04,Tablet,Tablet,Karan Singh,Jaipur,4,15660,62640
+2021-04-04,Headphones,Headphone,Meera Joshi,Surat,8,1710,13680
+2021-04-04,Bluetooth Speaker,Headphone,Vikram Rao,Chennai,5,2380,11900
+2021-04-05,Headphones,Headphone,Aarav Shah,Mumbai,1,1910,1910
+2021-04-05,Power Bank,Accessories,Ananya Iyer,Pune,2,1180,2360
+2021-04-05,Laptop,Laptop,Ananya Iyer,Jaipur,1,41610,41610
+2021-04-05,Gaming Laptop,Laptop,Karan Singh,Delhi,4,69370,277480
+2021-04-06,Wired Earphones,Headphone,Aarav Shah,Pune,3,680,2040
+2021-04-06,Gaming Laptop,Laptop,Aarav Shah,Chennai,2,70170,140340
+2021-04-07,Laptop,Laptop,Neha Desai,Kolkata,5,39990,199950
+2021-04-07,Headphones,Headphone,Vikram Rao,Jaipur,2,1860,3720
+2021-04-08,Bluetooth Speaker,Headphone,Aarav Shah,Jaipur,1,2580,2580
+2021-04-08,Laptop,Laptop,Vikram Rao,Hyderabad,2,39460,78920
+2021-04-08,Headphones,Headphone,Neha Desai,Jaipur,2,1890,3780
+2021-04-08,Wired Earphones,Headphone,Vikram Rao,Kolkata,1,680,680
+2021-04-09,Smartphone,Cell Phone,Neha Desai,Jaipur,4,18010,72040
+2021-04-09,Laptop,Laptop,Karan Singh,Surat,8,45270,362160
+2021-04-09,Smartphone,Cell Phone,Karan Singh,Chennai,3,16650,49950
+2021-04-09,Wired Earphones,Headphone,Neha Desai,Delhi,3,750,2250
+2021-04-09,Tablet,Tablet,Meera Joshi,Delhi,1,14760,14760
+2021-04-09,Smartphone,Cell Phone,Neha Desai,Surat,3,18440,55320
+2021-04-09,Laptop,Laptop,Vikram Rao,Chennai,2,45080,90160
+2021-04-09,Smartwatch,Wearable,Rahul Mehta,Delhi,4,5400,21600
+2021-04-09,Laptop,Laptop,Neha Desai,Kolkata,2,41100,82200
+2021-04-09,Laptop,Laptop,Vikram Rao,Ahmedabad,1,40300,40300
+2021-04-10,Smartwatch,Wearable,Vikram Rao,Surat,2,5290,10580
+2021-04-10,Wired Earphones,Headphone,Rahul Mehta,Mumbai,4,720,2880
+2021-04-10,Wired Earphones,Headphone,Vikram Rao,Ahmedabad,1,690,690
+2021-04-10,Bluetooth Speaker,Headphone,Ananya Iyer,Chennai,5,2690,13450
+2021-04-10,Wired Earphones,Headphone,Meera Joshi,Kolkata,1,700,700
+2021-04-10,Bluetooth Speaker,Headphone,Priya Patel,Delhi,2,2680,5360
+2021-04-10,Power Bank,Accessories,Priya Patel,Jaipur,8,1160,9280
+2021-04-11,Smartwatch,Wearable,Rahul Mehta,Jaipur,4,5150,20600
+2021-04-11,Headphones,Headphone,Rahul Mehta,Jaipur,2,1730,3460
+2021-04-11,Smartphone,Cell Phone,Meera Joshi,Delhi,2,18590,37180
+2021-04-11,Smartphone,Cell Phone,Neha Desai,Delhi,1,19190,19190
+2021-04-11,Smartwatch,Wearable,Vikram Rao,Surat,8,5180,41440
+2021-04-11,Laptop,Laptop,Karan Singh,Ahmedabad,3,40290,120870
+2021-04-12,Laptop,Laptop,Karan Singh,Hyderabad,3,38850,116550
+2021-04-12,Tablet,Tablet,Ananya Iyer,Pune,2,15570,31140
+2021-04-12,Smartwatch,Wearable,Rahul Mehta,Ahmedabad,3,5430,16290
+2021-04-13,Bluetooth Speaker,Headphone,Aarav Shah,Kolkata,5,2640,13200
+2021-04-13,Smartphone,Cell Phone,Rahul Mehta,Ahmedabad,1,16740,16740
+2021-04-14,Wired Earphones,Headphone,Priya Patel,Bengaluru,1,690,690
+2021-04-14,Headphones,Headphone,Aarav Shah,Jaipur,2,1760,3520
+2021-04-15,Smartphone,Cell Phone,Meera Joshi,Hyderabad,6,16880,101280
+2021-04-15,Headphones,Headphone,Aarav Shah,Jaipur,5,1740,8700
+2021-04-15,Bluetooth Speaker,Headphone,Priya Patel,Mumbai,8,2600,20800
+2021-04-15,Bluetooth Speaker,Headphone,Karan Singh,Delhi,1,2730,2730
+2021-04-16,Gaming Laptop,Laptop,Vikram Rao,Mumbai,5,60360,301800
+2021-04-16,Wired Earphones,Headphone,Rahul Mehta,Ahmedabad,8,680,5440
+2021-04-16,Headphones,Headphone,Meera Joshi,Ahmedabad,5,1720,8600
+2021-04-16,Smartphone,Cell Phone,Meera Joshi,Bengaluru,5,19120,95600
+2021-04-16,Headphones,Headphone,Meera Joshi,Surat,1,1840,1840
+2021-04-16,Feature Phone,Cell Phone,Karan Singh,Mumbai,3,2750,8250
+2021-04-16,Headphones,Headphone,Neha Desai,Surat,2,1810,3620
+2021-04-17,Headphones,Headphone,Aarav Shah,Hyderabad,2,1760,3520
+2021-04-18,Smartwatch,Wearable,Priya Patel,Hyderabad,3,5590,16770
+2021-04-18,Tablet,Tablet,Neha Desai,Chennai,3,16080,48240
+2021-04-18,Headphones,Headphone,Ananya Iyer,Mumbai,4,1940,7760
+2021-04-18,Tablet,Tablet,Priya Patel,Chennai,3,14130,42390
+2021-04-18,Feature Phone,Cell Phone,Neha Desai,Chennai,1,2600,2600
+2021-04-19,Laptop,Laptop,Meera Joshi,Ahmedabad,4,39250,157000
+2021-04-19,Headphones,Headphone,Rahul Mehta,Chennai,6,1680,10080
+2021-04-19,Smartphone,Cell Phone,Ananya Iyer,Bengaluru,2,19490,38980
+2021-04-19,Power Bank,Accessories,Meera Joshi,Hyderabad,2,1310,2620
+2021-04-19,Tablet,Tablet,Rahul Mehta,Bengaluru,8,15550,124400
+2021-04-19,Smartphone,Cell Phone,Aarav Shah,Surat,2,19360,38720
+2021-04-19,Laptop,Laptop,Rahul Mehta,Kolkata,1,44060,44060
+2021-04-20,Power Bank,Accessories,Vikram Rao,Surat,8,1310,10480
+2021-04-20,Smartphone,Cell Phone,Ananya Iyer,Pune,3,18180,54540
+2021-04-20,Wired Earphones,Headphone,Ananya Iyer,Kolkata,3,720,2160
+2021-04-21,Laptop,Laptop,Karan Singh,Mumbai,2,44030,88060
+2021-04-21,Wired Earphones,Headphone,Meera Joshi,Chennai,2,750,1500
+2021-04-21,Smartphone,Cell Phone,Meera Joshi,Bengaluru,3,18540,55620
+2021-04-22,Tablet,Tablet,Aarav Shah,Chennai,1,13850,13850
+2021-04-22,Headphones,Headphone,Priya Patel,Hyderabad,2,1750,3500
+2021-04-22,Wired Earphones,Headphone,Neha Desai,Chennai,1,720,720
+2021-04-22,Gaming Laptop,Laptop,Aarav Shah,Chennai,10,68930,689300
+2021-04-23,Headphones,Headphone,Neha Desai,Kolkata,4,1820,7280
+2021-04-23,Power Bank,Accessories,Priya Patel,Bengaluru,10,1240,12400
+2021-04-23,Smartphone,Cell Phone,Neha Desai,Pune,2,17090,34180
+2021-04-23,Wired Earphones,Headphone,Neha Desai,Surat,3,680,2040
+2021-04-23,Smartwatch,Wearable,Karan Singh,Delhi,5,5810,29050
+2021-04-24,Laptop,Laptop,Neha Desai,Delhi,4,42580,170320
+2021-04-24,Tablet,Tablet,Ananya Iyer,Surat,2,15560,31120
+2021-04-24,Wired Earphones,Headphone,Neha Desai,Bengaluru,5,760,3800
+2021-04-25,Laptop,Laptop,Ananya Iyer,Mumbai,4,40390,161560
+2021-04-25,Headphones,Headphone,Priya Patel,Chennai,3,1830,5490
+2021-04-25,Wired Earphones,Headphone,Rahul Mehta,Pune,3,730,2190
+2021-04-25,Power Bank,Accessories,Aarav Shah,Jaipur,3,1140,3420
+2021-04-26,Smartwatch,Wearable,Rahul Mehta,Ahmedabad,2,5940,11880
+2021-04-26,Gaming Laptop,Laptop,Meera Joshi,Ahmedabad,8,64280,514240
+2021-04-26,Laptop,Laptop,Vikram Rao,Ahmedabad,5,41430,207150
+2021-04-26,Tablet,Tablet,Rahul Mehta,Mumbai,3,16470,49410
+2021-04-26,Smartwatch,Wearable,Neha Desai,Surat,2,5470,10940
+2021-04-27,Tablet,Tablet,Karan Singh,Hyderabad,6,14460,86760
+2021-04-27,Bluetooth Speaker,Headphone,Vikram Rao,Surat,6,2530,15180
+2021-04-27,Smartwatch,Wearable,Neha Desai,Ahmedabad,1,6020,6020
+2021-04-27,Bluetooth Speaker,Headphone,Ananya Iyer,Surat,2,2690,5380
+2021-04-27,Laptop,Laptop,Karan Singh,Bengaluru,2,44570,89140
+2021-04-28,Smartphone,Cell Phone,Karan Singh,Surat,8,18760,150080
+2021-04-28,Headphones,Headphone,Ananya Iyer,Surat,2,1670,3340
+2021-04-28,Headphones,Headphone,Priya Patel,Delhi,4,1730,6920
+2021-04-28,Bluetooth Speaker,Headphone,Priya Patel,Mumbai,2,2340,4680
+2021-04-29,Wired Earphones,Headphone,Rahul Mehta,Hyderabad,8,650,5200
+2021-04-29,Headphones,Headphone,Neha Desai,Bengaluru,5,1770,8850
+2021-04-29,Laptop,Laptop,Aarav Shah,Kolkata,6,43350,260100
+2021-04-29,Wired Earphones,Headphone,Vikram Rao,Surat,3,670,2010
+2021-04-29,Headphones,Headphone,Rahul Mehta,Jaipur,4,1680,6720
+2021-04-29,Smartphone,Cell Phone,Vikram Rao,Kolkata,3,19770,59310
+2021-04-30,Laptop,Laptop,Ananya Iyer,Bengaluru,2,44100,88200
+2021-04-30,Feature Phone,Cell Phone,Rahul Mehta,Mumbai,3,2330,6990
+2021-04-30,Headphones,Headphone,Meera Joshi,Ahmedabad,1,1890,1890
+2021-04-30,Bluetooth Speaker,Headphone,Neha Desai,Kolkata,3,2650,7950
+2021-04-30,Headphones,Headphone,Priya Patel,Hyderabad,2,1950,3900
+2021-05-01,Bluetooth Speaker,Headphone,Vikram Rao,Hyderabad,3,2740,8220
+2021-05-01,Tablet,Tablet,Priya Patel,Pune,5,13830,69150
+2021-05-01,Tablet,Tablet,Vikram Rao,Surat,4,14270,57080
+2021-05-01,Smartwatch,Wearable,Aarav Shah,Bengaluru,3,5310,15930
+2021-05-01,Smartwatch,Wearable,Neha Desai,Jaipur,2,5700,11400
+2021-05-02,Wired Earphones,Headphone,Neha Desai,Bengaluru,3,690,2070
+2021-05-02,Bluetooth Speaker,Headphone,Neha Desai,Bengaluru,1,2450,2450
+2021-05-02,Laptop,Laptop,Meera Joshi,Kolkata,2,42800,85600
+2021-05-02,Wired Earphones,Headphone,Aarav Shah,Ahmedabad,2,650,1300
+2021-05-02,Smartphone,Cell Phone,Priya Patel,Delhi,2,17900,35800
+2021-05-02,Headphones,Headphone,Vikram Rao,Pune,1,1810,1810
+2021-05-03,Bluetooth Speaker,Headphone,Vikram Rao,Pune,8,2580,20640
+2021-05-04,Power Bank,Accessories,Karan Singh,Jaipur,4,1220,4880
+2021-05-04,Smartphone,Cell Phone,Priya Patel,Delhi,4,19720,78880
+2021-05-04,Bluetooth Speaker,Headphone,Priya Patel,Jaipur,1,2500,2500
+2021-05-04,Power Bank,Accessories,Rahul Mehta,Chennai,4,1300,5200
+2021-05-04,Headphones,Headphone,Vikram Rao,Pune,5,1670,8350
+2021-05-05,Smartphone,Cell Phone,Rahul Mehta,Mumbai,1,18450,18450
+2021-05-05,Wired Earphones,Headphone,Rahul Mehta,Ahmedabad,2,670,1340
+2021-05-05,Headphones,Headphone,Neha Desai,Bengaluru,6,1690,10140
+2021-05-05,Headphones,Headphone,Karan Singh,Pune,1,1680,1680
+2021-05-06,Headphones,Headphone,Rahul Mehta,Ahmedabad,3,1780,5340
+2021-05-06,Bluetooth Speaker,Headphone,Priya Patel,Bengaluru,2,2480,4960
+2021-05-06,Wired Earphones,Headphone,Rahul Mehta,Mumbai,6,670,4020
+2021-05-06,Smartphone,Cell Phone,Neha Desai,Jaipur,6,16850,101100
+2021-05-06,Bluetooth Speaker,Headphone,Priya Patel,Jaipur,3,2610,7830
+2021-05-07,Gaming Laptop,Laptop,Karan Singh,Kolkata,2,62160,124320
+2021-05-07,Smartwatch,Wearable,Priya Patel,Ahmedabad,5,5080,25400
+2021-05-07,Bluetooth Speaker,Headphone,Rahul Mehta,Bengaluru,2,2700,5400
+2021-05-07,Smartphone,Cell Phone,Vikram Rao,Delhi,4,17400,69600
+2021-05-07,Smartwatch,Wearable,Meera Joshi,Bengaluru,10,5780,57800
+2021-05-07,Gaming Laptop,Laptop,Rahul Mehta,Jaipur,6,69440,416640
+2021-05-08,Wired Earphones,Headphone,Vikram Rao,Delhi,2,700,1400
+2021-05-08,Laptop,Laptop,Rahul Mehta,Hyderabad,3,44650,133950
+2021-05-09,Power Bank,Accessories,Priya Patel,Surat,5,1250,6250
+2021-05-09,Gaming Laptop,Laptop,Karan Singh,Surat,4,69850,279400
+2021-05-09,Headphones,Headphone,Ananya Iyer,Pune,8,1860,14880
+2021-05-10,Bluetooth Speaker,Headphone,Neha Desai,Pune,1,2530,2530
+2021-05-10,Headphones,Headphone,Vikram Rao,Mumbai,6,1950,11700
+2021-05-10,Gaming Laptop,Laptop,Rahul Mehta,Delhi,2,68250,136500
+2021-05-10,Feature Phone,Cell Phone,Meera Joshi,Hyderabad,1,2650,2650
+2021-05-10,Gaming Laptop,Laptop,Aarav Shah,Surat,2,60440,120880
+2021-05-10,Smartphone,Cell Phone,Priya Patel,Kolkata,2,19720,39440
+2021-05-11,Tablet,Tablet,Aarav Shah,Surat,1,15620,15620
+2021-05-11,Smartphone,Cell Phone,Neha Desai,Delhi,2,16990,33980
+2021-05-11,Headphones,Headphone,Aarav Shah,Pune,3,1780,5340
+2021-05-12,Gaming Laptop,Laptop,Priya Patel,Pune,2,67020,134040
+2021-05-12,Feature Phone,Cell Phone,Rahul Mehta,Bengaluru,4,2620,10480
+2021-05-13,Wired Earphones,Headphone,Neha Desai,Kolkata,4,660,2640
+2021-05-13,Feature Phone,Cell Phone,Rahul Mehta,Jaipur,3,2440,7320
+2021-05-13,Smartwatch,Wearable,Karan Singh,Jaipur,1,5980,5980
+2021-05-14,Headphones,Headphone,Rahul Mehta,Chennai,1,1660,1660
+2021-05-14,Laptop,Laptop,Rahul Mehta,Chennai,6,43560,261360
+2021-05-14,Power Bank,Accessories,Rahul Mehta,Jaipur,2,1170,2340
+2021-05-14,Laptop,Laptop,Rahul Mehta,Ahmedabad,1,45410,45410
+2021-05-14,Smartwatch,Wearable,Aarav Shah,Hyderabad,5,5310,26550
+2021-05-14,Wired Earphones,Headphone,Ananya Iyer,Mumbai,1,680,680
+2021-05-14,Headphones,Headphone,Vikram Rao,Surat,2,1840,3680
+2021-05-14,Headphones,Headphone,Meera Joshi,Bengaluru,2,1720,3440
+2021-05-15,Smartwatch,Wearable,Priya Patel,Kolkata,2,6030,12060
+2021-05-16,Laptop,Laptop,Meera Joshi,Delhi,3,41630,124890
+2021-05-16,Laptop,Laptop,Meera Joshi,Kolkata,3,45440,136320
+2021-05-16,Laptop,Laptop,Aarav Shah,Hyderabad,6,40090,240540
+2021-05-17,Tablet,Tablet,Priya Patel,Delhi,1,14800,14800
+2021-05-17,Tablet,Tablet,Priya Patel,Hyderabad,3,15290,45870
+2021-05-18,Power Bank,Accessories,Ananya Iyer,Ahmedabad,2,1130,2260
+2021-05-18,Laptop,Laptop,Karan Singh,Surat,3,40850,122550
+2021-05-18,Headphones,Headphone,Rahul Mehta,Jaipur,1,1700,1700
+2021-05-18,Smartphone,Cell Phone,Aarav Shah,Jaipur,4,18330,73320
+2021-05-19,Smartphone,Cell Phone,Karan Singh,Bengaluru,2,18440,36880
+2021-05-20,Power Bank,Accessories,Priya Patel,Ahmedabad,3,1210,3630
+2021-05-20,Tablet,Tablet,Vikram Rao,Chennai,8,14830,118640
+2021-05-21,Laptop,Laptop,Karan Singh,Delhi,5,44470,222350
+2021-05-21,Laptop,Laptop,Ananya Iyer,Mumbai,2,45310,90620
+2021-05-22,Gaming Laptop,Laptop,Neha Desai,Pune,2,64240,128480
+2021-05-22,Wired Earphones,Headphone,Neha Desai,Ahmedabad,3,660,1980
+2021-05-22,Smartphone,Cell Phone,Neha Desai,Ahmedabad,3,17080,51240
+2021-05-23,Smartphone,Cell Phone,Ananya Iyer,Ahmedabad,1,17010,17010
+2021-05-23,Headphones,Headphone,Ananya Iyer,Kolkata,1,1710,1710
+2021-05-23,Smartphone,Cell Phone,Neha Desai,Mumbai,4,19140,76560
+2021-05-23,Headphones,Headphone,Vikram Rao,Delhi,4,1850,7400
+2021-05-24,Power Bank,Accessories,Aarav Shah,Mumbai,3,1210,3630
+2021-05-24,Tablet,Tablet,Meera Joshi,Ahmedabad,1,15050,15050
+2021-05-24,Smartphone,Cell Phone,Rahul Mehta,Pune,2,17360,34720
+2021-05-24,Smartphone,Cell Phone,Aarav Shah,Chennai,2,19630,39260
+2021-05-25,Smartwatch,Wearable,Vikram Rao,Pune,3,6020,18060
+2021-05-25,Headphones,Headphone,Aarav Shah,Mumbai,10,1720,17200
+2021-05-25,Headphones,Headphone,Vikram Rao,Hyderabad,3,1700,5100
+2021-05-25,Smartphone,Cell Phone,Rahul Mehta,Jaipur,4,16870,67480
+2021-05-25,Headphones,Headphone,Rahul Mehta,Mumbai,8,1660,13280
+2021-05-25,Headphones,Headphone,Vikram Rao,Jaipur,3,1760,5280
+2021-05-26,Feature Phone,Cell Phone,Vikram Rao,Bengaluru,2,2710,5420
+2021-05-26,Bluetooth Speaker,Headphone,Aarav Shah,Kolkata,10,2330,23300
+2021-05-27,Tablet,Tablet,Rahul Mehta,Bengaluru,1,16180,16180
+2021-05-27,Smartphone,Cell Phone,Ananya Iyer,Ahmedabad,2,17290,34580
+2021-05-27,Laptop,Laptop,Meera Joshi,Delhi,1,40210,40210
+2021-05-27,Smartwatch,Wearable,Priya Patel,Ahmedabad,2,5080,10160
+2021-05-27,Power Bank,Accessories,Neha Desai,Jaipur,8,1160,9280
+2021-05-27,Headphones,Headphone,Meera Joshi,Chennai,3,1720,5160
+2021-05-28,Smartphone,Cell Phone,Priya Patel,Hyderabad,2,19270,38540
+2021-05-28,Feature Phone,Cell Phone,Rahul Mehta,Delhi,2,2310,4620
+2021-05-28,Smartwatch,Wearable,Priya Patel,Pune,10,5940,59400
+2021-05-28,Bluetooth Speaker,Headphone,Aarav Shah,Bengaluru,2,2600,5200
+2021-05-28,Gaming Laptop,Laptop,Vikram Rao,Hyderabad,10,62510,625100
+2021-05-29,Laptop,Laptop,Meera Joshi,Hyderabad,10,38970,389700
+2021-05-29,Headphones,Headphone,Vikram Rao,Bengaluru,5,1840,9200
+2021-05-29,Wired Earphones,Headphone,Aarav Shah,Bengaluru,4,760,3040
+2021-05-29,Headphones,Headphone,Rahul Mehta,Mumbai,2,1750,3500
+2021-05-29,Feature Phone,Cell Phone,Neha Desai,Bengaluru,10,2600,26000
+2021-05-29,Smartwatch,Wearable,Vikram Rao,Pune,2,5600,11200
+2021-05-30,Bluetooth Speaker,Headphone,Neha Desai,Ahmedabad,1,2600,2600
+2021-05-30,Laptop,Laptop,Ananya Iyer,Hyderabad,2,40530,81060
+2021-05-30,Smartwatch,Wearable,Meera Joshi,Pune,3,5590,16770
+2021-05-31,Wired Earphones,Headphone,Rahul Mehta,Bengaluru,1,770,770
+2021-05-31,Bluetooth Speaker,Headphone,Vikram Rao,Ahmedabad,1,2620,2620
+2021-05-31,Wired Earphones,Headphone,Vikram Rao,Pune,2,720,1440
+2021-05-31,Power Bank,Accessories,Neha Desai,Hyderabad,5,1220,6100
+2021-05-31,Smartphone,Cell Phone,Ananya Iyer,Ahmedabad,5,17660,88300
+2021-05-31,Bluetooth Speaker,Headphone,Meera Joshi,Jaipur,6,2460,14760
+2021-06-01,Feature Phone,Cell Phone,Priya Patel,Ahmedabad,3,2700,8100
+2021-06-01,Headphones,Headphone,Meera Joshi,Jaipur,2,1760,3520
+2021-06-01,Smartphone,Cell Phone,Ananya Iyer,Hyderabad,8,17850,142800
+2021-06-01,Smartwatch,Wearable,Priya Patel,Hyderabad,2,5140,10280
+2021-06-01,Bluetooth Speaker,Headphone,Priya Patel,Ahmedabad,2,2740,5480
+2021-06-01,Laptop,Laptop,Karan Singh,Mumbai,4,40900,163600
+2021-06-01,Laptop,Laptop,Neha Desai,Mumbai,3,45750,137250
+2021-06-01,Bluetooth Speaker,Headphone,Karan Singh,Pune,2,2650,5300
+2021-06-02,Headphones,Headphone,Meera Joshi,Surat,8,1730,13840
+2021-06-02,Laptop,Laptop,Priya Patel,Hyderabad,3,38910,116730
+2021-06-02,Gaming Laptop,Laptop,Aarav Shah,Chennai,2,60010,120020
+2021-06-02,Power Bank,Accessories,Vikram Rao,Surat,3,1220,3660
+2021-06-03,Power Bank,Accessories,Neha Desai,Pune,2,1290,2580
+2021-06-03,Smartphone,Cell Phone,Ananya Iyer,Pune,3,18890,56670
+2021-06-03,Laptop,Laptop,Ananya Iyer,Delhi,6,46170,277020
+2021-06-03,Gaming Laptop,Laptop,Neha Desai,Kolkata,6,64400,386400
+2021-06-03,Bluetooth Speaker,Headphone,Ananya Iyer,Bengaluru,3,2330,6990
+2021-06-03,Gaming Laptop,Laptop,Karan Singh,Hyderabad,2,64690,129380
+2021-06-03,Tablet,Tablet,Meera Joshi,Bengaluru,4,16350,65400
+2021-06-03,Smartphone,Cell Phone,Neha Desai,Mumbai,2,17850,35700
+2021-06-04,Smartphone,Cell Phone,Vikram Rao,Mumbai,2,19390,38780
+2021-06-04,Smartphone,Cell Phone,Vikram Rao,Mumbai,6,18910,113460
+2021-06-04,Tablet,Tablet,Ananya Iyer,Ahmedabad,8,14310,114480
+2021-06-04,Tablet,Tablet,Ananya Iyer,Ahmedabad,6,16080,96480
+2021-06-05,Bluetooth Speaker,Headphone,Rahul Mehta,Jaipur,8,2340,18720
+2021-06-05,Tablet,Tablet,Aarav Shah,Chennai,3,13820,41460
+2021-06-06,Wired Earphones,Headphone,Ananya Iyer,Ahmedabad,2,750,1500
+2021-06-07,Headphones,Headphone,Neha Desai,Delhi,1,1730,1730
+2021-06-07,Tablet,Tablet,Vikram Rao,Jaipur,2,15970,31940
+2021-06-08,Wired Earphones,Headphone,Meera Joshi,Delhi,1,670,670
+2021-06-09,Smartphone,Cell Phone,Rahul Mehta,Kolkata,10,19300,193000
+2021-06-09,Laptop,Laptop,Meera Joshi,Kolkata,2,45770,91540
+2021-06-09,Headphones,Headphone,Neha Desai,Mumbai,3,1780,5340
+2021-06-09,Bluetooth Speaker,Headphone,Aarav Shah,Chennai,8,2750,22000
+2021-06-09,Smartphone,Cell Phone,Ananya Iyer,Hyderabad,2,19440,38880
+2021-06-09,Headphones,Headphone,Ananya Iyer,Chennai,1,1810,1810
+2021-06-09,Bluetooth Speaker,Headphone,Meera Joshi,Bengaluru,2,2700,5400
+2021-06-10,Wired Earphones,Headphone,Aarav Shah,Mumbai,2,650,1300
+2021-06-10,Bluetooth Speaker,Headphone,Ananya Iyer,Kolkata,5,2550,12750
+2021-06-10,Power Bank,Accessories,Rahul Mehta,Pune,1,1280,1280
+2021-06-10,Gaming Laptop,Laptop,Karan Singh,Hyderabad,10,67080,670800
+2021-06-10,Headphones,Headphone,Neha Desai,Surat,1,1900,1900
+2021-06-11,Smartphone,Cell Phone,Vikram Rao,Hyderabad,1,18350,18350
+2021-06-11,Laptop,Laptop,Karan Singh,Bengaluru,5,40450,202250
+2021-06-11,Headphones,Headphone,Karan Singh,Mumbai,4,1790,7160
+2021-06-11,Gaming Laptop,Laptop,Vikram Rao,Chennai,5,67010,335050
+2021-06-11,Power Bank,Accessories,Neha Desai,Ahmedabad,2,1160,2320
+2021-06-12,Smartphone,Cell Phone,Meera Joshi,Jaipur,3,19170,57510
+2021-06-12,Bluetooth Speaker,Headphone,Rahul Mehta,Ahmedabad,2,2640,5280
+2021-06-12,Headphones,Headphone,Vikram Rao,Surat,5,1860,9300
+2021-06-13,Wired Earphones,Headphone,Meera Joshi,Hyderabad,5,730,3650
+2021-06-13,Power Bank,Accessories,Vikram Rao,Chennai,2,1250,2500
+2021-06-13,Laptop,Laptop,Aarav Shah,Chennai,5,41950,209750
+2021-06-13,Headphones,Headphone,Karan Singh,Pune,10,1780,17800
+2021-06-13,Bluetooth Speaker,Headphone,Ananya Iyer,Delhi,1,2450,2450
+2021-06-13,Power Bank,Accessories,Aarav Shah,Hyderabad,1,1200,1200
+2021-06-13,Smartwatch,Wearable,Rahul Mehta,Delhi,10,6020,60200
+2021-06-14,Laptop,Laptop,Karan Singh,Mumbai,3,43680,131040
+2021-06-14,Smartphone,Cell Phone,Vikram Rao,Ahmedabad,1,19710,19710
+2021-06-14,Headphones,Headphone,Karan Singh,Hyderabad,3,1680,5040
+2021-06-15,Smartwatch,Wearable,Ananya Iyer,Pune,1,5940,5940
+2021-06-15,Bluetooth Speaker,Headphone,Priya Patel,Delhi,3,2480,7440
+2021-06-15,Power Bank,Accessories,Rahul Mehta,Pune,2,1190,2380
+2021-06-15,Gaming Laptop,Laptop,Meera Joshi,Jaipur,4,64830,259320
+2021-06-16,Smartphone,Cell Phone,Karan Singh,Surat,5,16740,83700
+2021-06-16,Feature Phone,Cell Phone,Vikram Rao,Chennai,3,2750,8250
+2021-06-16,Bluetooth Speaker,Headphone,Priya Patel,Kolkata,1,2480,2480
+2021-06-16,Headphones,Headphone,Neha Desai,Kolkata,3,1770,5310
+2021-06-16,Laptop,Laptop,Neha Desai,Delhi,2,45190,90380
+2021-06-17,Smartphone,Cell Phone,Ananya Iyer,Pune,2,17190,34380
+2021-06-17,Gaming Laptop,Laptop,Priya Patel,Surat,2,70880,141760
+2021-06-17,Tablet,Tablet,Karan Singh,Bengaluru,8,15940,127520
+2021-06-17,Headphones,Headphone,Rahul Mehta,Pune,4,1920,7680
+2021-06-17,Wired Earphones,Headphone,Neha Desai,Delhi,8,660,5280
+2021-06-17,Smartwatch,Wearable,Priya Patel,Ahmedabad,1,5910,5910
+2021-06-18,Gaming Laptop,Laptop,Meera Joshi,Pune,6,65980,395880
+2021-06-18,Power Bank,Accessories,Priya Patel,Hyderabad,5,1180,5900
+2021-06-18,Gaming Laptop,Laptop,Vikram Rao,Pune,3,71010,213030
+2021-06-18,Power Bank,Accessories,Aarav Shah,Jaipur,1,1320,1320
+2021-06-18,Wired Earphones,Headphone,Aarav Shah,Delhi,1,700,700
+2021-06-20,Laptop,Laptop,Rahul Mehta,Hyderabad,3,43840,131520
+2021-06-20,Laptop,Laptop,Rahul Mehta,Delhi,1,46040,46040
+2021-06-20,Laptop,Laptop,Karan Singh,Ahmedabad,2,42360,84720
+2021-06-20,Smartphone,Cell Phone,Ananya Iyer,Chennai,3,18930,56790
+2021-06-20,Smartphone,Cell Phone,Karan Singh,Pune,2,18670,37340
+2021-06-20,Smartphone,Cell Phone,Karan Singh,Jaipur,2,18190,36380
+2021-06-21,Feature Phone,Cell Phone,Vikram Rao,Mumbai,2,2330,4660
+2021-06-21,Smartphone,Cell Phone,Neha Desai,Pune,5,16700,83500
+2021-06-21,Bluetooth Speaker,Headphone,Meera Joshi,Surat,1,2670,2670
+2021-06-21,Feature Phone,Cell Phone,Karan Singh,Jaipur,3,2680,8040
+2021-06-22,Headphones,Headphone,Meera Joshi,Mumbai,3,1860,5580
+2021-06-22,Smartwatch,Wearable,Rahul Mehta,Jaipur,3,5780,17340
+2021-06-22,Wired Earphones,Headphone,Neha Desai,Bengaluru,2,720,1440
+2021-06-22,Smartphone,Cell Phone,Karan Singh,Kolkata,1,17290,17290
+2021-06-22,Smartphone,Cell Phone,Ananya Iyer,Kolkata,1,18610,18610
+2021-06-22,Smartwatch,Wearable,Vikram Rao,Mumbai,2,5730,11460
+2021-06-23,Bluetooth Speaker,Headphone,Vikram Rao,Delhi,4,2610,10440
+2021-06-23,Bluetooth Speaker,Headphone,Priya Patel,Mumbai,1,2560,2560
+2021-06-24,Tablet,Tablet,Priya Patel,Jaipur,1,14790,14790
+2021-06-24,Wired Earphones,Headphone,Aarav Shah,Ahmedabad,2,690,1380
+2021-06-24,Bluetooth Speaker,Headphone,Ananya Iyer,Bengaluru,1,2310,2310
+2021-06-24,Laptop,Laptop,Ananya Iyer,Delhi,10,40400,404000
+2021-06-24,Smartphone,Cell Phone,Aarav Shah,Delhi,3,18460,55380
+2021-06-24,Tablet,Tablet,Aarav Shah,Delhi,1,15230,15230
+2021-06-25,Laptop,Laptop,Meera Joshi,Mumbai,4,40890,163560
+2021-06-25,Laptop,Laptop,Neha Desai,Kolkata,6,42660,255960
+2021-06-25,Laptop,Laptop,Vikram Rao,Pune,3,45910,137730
+2021-06-25,Tablet,Tablet,Rahul Mehta,Chennai,3,15830,47490
+2021-06-25,Wired Earphones,Headphone,Meera Joshi,Hyderabad,5,730,3650
+2021-06-25,Headphones,Headphone,Karan Singh,Mumbai,6,1720,10320
+2021-06-26,Headphones,Headphone,Neha Desai,Surat,3,1930,5790
+2021-06-26,Tablet,Tablet,Vikram Rao,Surat,5,16140,80700
+2021-06-26,Smartwatch,Wearable,Neha Desai,Chennai,2,5320,10640
+2021-06-26,Headphones,Headphone,Neha Desai,Chennai,3,1720,5160
+2021-06-26,Wired Earphones,Headphone,Rahul Mehta,Surat,1,770,770
+2021-06-26,Wired Earphones,Headphone,Vikram Rao,Hyderabad,3,700,2100
+2021-06-27,Gaming Laptop,Laptop,Karan Singh,Pune,4,69720,278880
+2021-06-27,Laptop,Laptop,Vikram Rao,Mumbai,3,39410,118230
+2021-06-27,Headphones,Headphone,Vikram Rao,Surat,4,1810,7240
+2021-06-27,Headphones,Headphone,Vikram Rao,Mumbai,6,1670,10020
+2021-06-27,Headphones,Headphone,Priya Patel,Mumbai,3,1850,5550
+2021-06-27,Wired Earphones,Headphone,Vikram Rao,Hyderabad,4,740,2960
+2021-06-27,Headphones,Headphone,Aarav Shah,Delhi,1,1830,1830
+2021-06-27,Smartphone,Cell Phone,Karan Singh,Hyderabad,6,18030,108180
+2021-06-28,Bluetooth Speaker,Headphone,Vikram Rao,Ahmedabad,6,2470,14820
+2021-06-28,Smartphone,Cell Phone,Meera Joshi,Surat,1,19610,19610
+2021-06-28,Tablet,Tablet,Aarav Shah,Pune,3,14010,42030
+2021-06-28,Feature Phone,Cell Phone,Karan Singh,Bengaluru,2,2590,5180
+2021-06-28,Headphones,Headphone,Ananya Iyer,Chennai,1,1890,1890
+2021-06-28,Headphones,Headphone,Ananya Iyer,Surat,1,1690,1690
+2021-06-28,Smartphone,Cell Phone,Neha Desai,Hyderabad,2,19620,39240
+2021-06-29,Power Bank,Accessories,Meera Joshi,Hyderabad,5,1230,6150
+2021-06-29,Smartwatch,Wearable,Karan Singh,Hyderabad,4,5160,20640
+2021-06-29,Smartphone,Cell Phone,Priya Patel,Mumbai,2,17650,35300
+2021-06-29,Smartphone,Cell Phone,Aarav Shah,Kolkata,2,18380,36760
+2021-06-29,Smartphone,Cell Phone,Priya Patel,Pune,2,18730,37460
+2021-06-30,Power Bank,Accessories,Meera Joshi,Hyderabad,1,1240,1240
+2021-06-30,Smartphone,Cell Phone,Meera Joshi,Mumbai,6,17500,105000
+2021-06-30,Wired Earphones,Headphone,Priya Patel,Jaipur,10,660,6600
+2021-07-01,Wired Earphones,Headphone,Vikram Rao,Delhi,8,720,5760
+2021-07-01,Smartphone,Cell Phone,Aarav Shah,Chennai,3,18140,54420
+2021-07-02,Smartwatch,Wearable,Meera Joshi,Ahmedabad,6,5370,32220
+2021-07-02,Tablet,Tablet,Priya Patel,Pune,4,15880,63520
+2021-07-02,Wired Earphones,Headphone,Aarav Shah,Chennai,3,660,1980
+2021-07-02,Gaming Laptop,Laptop,Rahul Mehta,Jaipur,8,65170,521360
+2021-07-03,Wired Earphones,Headphone,Karan Singh,Kolkata,2,700,1400
+2021-07-03,Tablet,Tablet,Aarav Shah,Pune,3,14290,42870
+2021-07-03,Tablet,Tablet,Ananya Iyer,Ahmedabad,1,14790,14790
+2021-07-03,Headphones,Headphone,Neha Desai,Kolkata,1,1730,1730
+2021-07-04,Headphones,Headphone,Neha Desai,Mumbai,4,1720,6880
+2021-07-04,Tablet,Tablet,Vikram Rao,Bengaluru,2,15000,30000
+2021-07-05,Smartphone,Cell Phone,Rahul Mehta,Mumbai,2,18190,36380
+2021-07-05,Smartphone,Cell Phone,Karan Singh,Ahmedabad,2,18050,36100
+2021-07-05,Laptop,Laptop,Ananya Iyer,Bengaluru,1,42230,42230
+2021-07-05,Laptop,Laptop,Karan Singh,Hyderabad,4,45250,181000
+2021-07-06,Wired Earphones,Headphone,Rahul Mehta,Ahmedabad,3,690,2070
+2021-07-06,Headphones,Headphone,Neha Desai,Kolkata,4,1870,7480
+2021-07-06,Bluetooth Speaker,Headphone,Priya Patel,Surat,3,2330,6990
+2021-07-06,Tablet,Tablet,Karan Singh,Chennai,3,13840,41520
+2021-07-06,Tablet,Tablet,Ananya Iyer,Delhi,3,14210,42630
+2021-07-06,Smartwatch,Wearable,Meera Joshi,Kolkata,5,5480,27400
+2021-07-06,Headphones,Headphone,Vikram Rao,Bengaluru,1,1740,1740
+2021-07-06,Laptop,Laptop,Ananya Iyer,Mumbai,1,45240,45240
+2021-07-07,Tablet,Tablet,Aarav Shah,Bengaluru,1,15450,15450
+2021-07-07,Headphones,Headphone,Priya Patel,Jaipur,1,1710,1710
+2021-07-07,Laptop,Laptop,Rahul Mehta,Pune,1,41450,41450
+2021-07-07,Bluetooth Speaker,Headphone,Vikram Rao,Bengaluru,3,2570,7710
+2021-07-07,Smartphone,Cell Phone,Ananya Iyer,Delhi,3,17680,53040
+2021-07-07,Bluetooth Speaker,Headphone,Aarav Shah,Jaipur,8,2430,19440
+2021-07-07,Wired Earphones,Headphone,Priya Patel,Mumbai,5,730,3650
+2021-07-08,Tablet,Tablet,Ananya Iyer,Ahmedabad,2,14700,29400
+2021-07-08,Bluetooth Speaker,Headphone,Vikram Rao,Chennai,8,2630,21040
+2021-07-08,Power Bank,Accessories,Priya Patel,Chennai,3,1310,3930
+2021-07-08,Wired Earphones,Headphone,Neha Desai,Mumbai,1,750,750
+2021-07-08,Gaming Laptop,Laptop,Aarav Shah,Kolkata,2,64640,129280
+2021-07-09,Feature Phone,Cell Phone,Karan Singh,Kolkata,2,2410,4820
+2021-07-09,Headphones,Headphone,Karan Singh,Mumbai,3,1910,5730
+2021-07-09,Headphones,Headphone,Ananya Iyer,Pune,5,1930,9650
+2021-07-09,Wired Earphones,Headphone,Priya Patel,Mumbai,3,750,2250
+2021-07-09,Tablet,Tablet,Karan Singh,Mumbai,4,15230,60920
+2021-07-09,Smartphone,Cell Phone,Priya Patel,Pune,3,19360,58080
+2021-07-09,Tablet,Tablet,Karan Singh,Pune,2,14900,29800
+2021-07-10,Laptop,Laptop,Neha Desai,Delhi,2,46150,92300
+2021-07-10,Smartwatch,Wearable,Meera Joshi,Kolkata,1,5760,5760
+2021-07-10,Power Bank,Accessories,Ananya Iyer,Kolkata,5,1160,5800
+2021-07-10,Smartphone,Cell Phone,Vikram Rao,Delhi,3,17550,52650
+2021-07-11,Power Bank,Accessories,Karan Singh,Pune,4,1220,4880
+2021-07-11,Smartphone,Cell Phone,Aarav Shah,Delhi,3,18520,55560
+2021-07-11,Gaming Laptop,Laptop,Vikram Rao,Jaipur,1,65210,65210
+2021-07-11,Bluetooth Speaker,Headphone,Aarav Shah,Kolkata,8,2360,18880
+2021-07-11,Smartwatch,Wearable,Rahul Mehta,Delhi,3,5090,15270
+2021-07-11,Bluetooth Speaker,Headphone,Neha Desai,Hyderabad,4,2330,9320
+2021-07-11,Tablet,Tablet,Rahul Mehta,Surat,6,14290,85740
+2021-07-11,Feature Phone,Cell Phone,Ananya Iyer,Surat,4,2370,9480
+2021-07-12,Smartphone,Cell Phone,Aarav Shah,Ahmedabad,5,19640,98200
+2021-07-12,Laptop,Laptop,Karan Singh,Delhi,5,43530,217650
+2021-07-12,Wired Earphones,Headphone,Neha Desai,Ahmedabad,10,740,7400
+2021-07-13,Tablet,Tablet,Rahul Mehta,Hyderabad,2,16200,32400
+2021-07-13,Bluetooth Speaker,Headphone,Meera Joshi,Mumbai,3,2590,7770
+2021-07-13,Smartphone,Cell Phone,Ananya Iyer,Ahmedabad,2,18870,37740
+2021-07-13,Headphones,Headphone,Neha Desai,Delhi,5,1800,9000
+2021-07-14,Smartphone,Cell Phone,Ananya Iyer,Ahmedabad,5,19360,96800
+2021-07-14,Laptop,Laptop,Ananya Iyer,Bengaluru,4,39550,158200
+2021-07-14,Gaming Laptop,Laptop,Aarav Shah,Ahmedabad,2,68510,137020
+2021-07-14,Smartphone,Cell Phone,Priya Patel,Jaipur,5,17040,85200
+2021-07-15,Headphones,Headphone,Rahul Mehta,Mumbai,3,1890,5670
+2021-07-15,Smartwatch,Wearable,Priya Patel,Bengaluru,1,5540,5540
+2021-07-15,Smartphone,Cell Phone,Priya Patel,Pune,2,17400,34800
+2021-07-15,Smartphone,Cell Phone,Rahul Mehta,Chennai,1,18290,18290
+2021-07-15,Headphones,Headphone,Rahul Mehta,Bengaluru,2,1900,3800
+2021-07-15,Power Bank,Accessories,Priya Patel,Jaipur,2,1300,2600
+2021-07-16,Laptop,Laptop,Karan Singh,Jaipur,2,41470,82940
+2021-07-16,Wired Earphones,Headphone,Ananya Iyer,Bengaluru,2,670,1340
+2021-07-16,Headphones,Headphone,Ananya Iyer,Surat,2,1660,3320
+2021-07-16,Bluetooth Speaker,Headphone,Aarav Shah,Mumbai,1,2560,2560
+2021-07-17,Wired Earphones,Headphone,Aarav Shah,Chennai,1,670,670
+2021-07-17,Tablet,Tablet,Priya Patel,Ahmedabad,3,15450,46350
+2021-07-17,Feature Phone,Cell Phone,Meera Joshi,Jaipur,4,2640,10560
+2021-07-17,Tablet,Tablet,Karan Singh,Bengaluru,2,16360,32720
+2021-07-18,Smartwatch,Wearable,Karan Singh,Bengaluru,2,5710,11420
+2021-07-18,Bluetooth Speaker,Headphone,Neha Desai,Mumbai,5,2710,13550
+2021-07-18,Power Bank,Accessories,Rahul Mehta,Bengaluru,1,1160,1160
+2021-07-18,Gaming Laptop,Laptop,Rahul Mehta,Pune,3,66010,198030
+2021-07-19,Laptop,Laptop,Priya Patel,Delhi,4,40690,162760
+2021-07-20,Smartphone,Cell Phone,Ananya Iyer,Ahmedabad,1,17600,17600
+2021-07-20,Headphones,Headphone,Aarav Shah,Pune,3,1670,5010
+2021-07-20,Bluetooth Speaker,Headphone,Ananya Iyer,Kolkata,1,2510,2510
+2021-07-20,Headphones,Headphone,Vikram Rao,Jaipur,3,1890,5670
+2021-07-20,Smartwatch,Wearable,Priya Patel,Mumbai,6,6010,36060
+2021-07-21,Power Bank,Accessories,Ananya Iyer,Kolkata,5,1130,5650
+2021-07-21,Smartphone,Cell Phone,Meera Joshi,Mumbai,1,18320,18320
+2021-07-22,Power Bank,Accessories,Karan Singh,Ahmedabad,3,1250,3750
+2021-07-22,Power Bank,Accessories,Meera Joshi,Bengaluru,1,1310,1310
+2021-07-22,Wired Earphones,Headphone,Aarav Shah,Jaipur,3,760,2280
+2021-07-22,Smartwatch,Wearable,Aarav Shah,Jaipur,1,5560,5560
+2021-07-22,Smartphone,Cell Phone,Priya Patel,Jaipur,1,18800,18800
+2021-07-22,Bluetooth Speaker,Headphone,Meera Joshi,Hyderabad,6,2550,15300
+2021-07-23,Feature Phone,Cell Phone,Vikram Rao,Kolkata,4,2540,10160
+2021-07-23,Wired Earphones,Headphone,Priya Patel,Jaipur,4,730,2920
+2021-07-24,Wired Earphones,Headphone,Ananya Iyer,Delhi,10,710,7100
+2021-07-24,Gaming Laptop,Laptop,Ananya Iyer,Pune,2,67960,135920
+2021-07-24,Laptop,Laptop,Karan Singh,Ahmedabad,1,41350,41350
+2021-07-25,Smartwatch,Wearable,Aarav Shah,Hyderabad,5,5310,26550
+2021-07-25,Wired Earphones,Headphone,Ananya Iyer,Bengaluru,6,680,4080
+2021-07-25,Headphones,Headphone,Ananya Iyer,Ahmedabad,1,1800,1800
+2021-07-25,Headphones,Headphone,Priya Patel,Hyderabad,1,1850,1850
+2021-07-25,Headphones,Headphone,Karan Singh,Chennai,3,1850,5550
+2021-07-25,Smartphone,Cell Phone,Aarav Shah,Surat,4,18710,74840
+2021-07-26,Smartphone,Cell Phone,Vikram Rao,Kolkata,4,19380,77520
+2021-07-26,Headphones,Headphone,Priya Patel,Kolkata,6,1950,11700
+2021-07-26,Headphones,Headphone,Rahul Mehta,Surat,1,1970,1970
+2021-07-26,Laptop,Laptop,Aarav Shah,Chennai,2,40310,80620
+2021-07-26,Smartphone,Cell Phone,Karan Singh,Surat,5,18160,90800
+2021-07-26,Headphones,Headphone,Ananya Iyer,Kolkata,2,1760,3520
+2021-07-26,Bluetooth Speaker,Headphone,Meera Joshi,Jaipur,4,2340,9360
+2021-07-27,Headphones,Headphone,Meera Joshi,Kolkata,1,1700,1700
+2021-07-27,Smartphone,Cell Phone,Aarav Shah,Surat,1,17450,17450
+2021-07-27,Power Bank,Accessories,Aarav Shah,Ahmedabad,5,1270,6350
+2021-07-27,Tablet,Tablet,Vikram Rao,Pune,4,15320,61280
+2021-07-27,Laptop,Laptop,Meera Joshi,Kolkata,3,38830,116490
+2021-07-27,Headphones,Headphone,Priya Patel,Kolkata,2,1810,3620
+2021-07-27,Gaming Laptop,Laptop,Karan Singh,Pune,4,71180,284720
+2021-07-27,Bluetooth Speaker,Headphone,Priya Patel,Bengaluru,5,2720,13600
+2021-07-28,Gaming Laptop,Laptop,Vikram Rao,Jaipur,10,62720,627200
+2021-07-28,Feature Phone,Cell Phone,Meera Joshi,Bengaluru,1,2400,2400
+2021-07-28,Smartwatch,Wearable,Ananya Iyer,Bengaluru,1,5950,5950
+2021-07-28,Feature Phone,Cell Phone,Aarav Shah,Hyderabad,3,2330,6990
+2021-07-29,Wired Earphones,Headphone,Priya Patel,Chennai,4,760,3040
+2021-07-29,Headphones,Headphone,Meera Joshi,Kolkata,3,1710,5130
+2021-07-29,Smartphone,Cell Phone,Priya Patel,Bengaluru,1,19470,19470
+2021-07-29,Headphones,Headphone,Karan Singh,Jaipur,1,1960,1960
+2021-07-30,Smartwatch,Wearable,Aarav Shah,Hyderabad,3,5860,17580
+2021-07-30,Smartphone,Cell Phone,Priya Patel,Hyderabad,1,17860,17860
+2021-07-30,Wired Earphones,Headphone,Ananya Iyer,Pune,3,760,2280
+2021-07-30,Smartphone,Cell Phone,Meera Joshi,Chennai,3,16840,50520
+2021-07-31,Headphones,Headphone,Priya Patel,Ahmedabad,4,1790,7160
+2021-07-31,Headphones,Headphone,Meera Joshi,Kolkata,3,1720,5160
+2021-08-01,Wired Earphones,Headphone,Meera Joshi,Mumbai,5,700,3500
+2021-08-01,Feature Phone,Cell Phone,Karan Singh,Hyderabad,3,2390,7170
+2021-08-01,Smartphone,Cell Phone,Vikram Rao,Mumbai,2,19260,38520
+2021-08-01,Smartphone,Cell Phone,Neha Desai,Delhi,8,17340,138720
+2021-08-02,Smartphone,Cell Phone,Meera Joshi,Hyderabad,2,17320,34640
+2021-08-02,Headphones,Headphone,Rahul Mehta,Delhi,2,1860,3720
+2021-08-02,Feature Phone,Cell Phone,Karan Singh,Kolkata,3,2580,7740
+2021-08-02,Smartwatch,Wearable,Rahul Mehta,Kolkata,5,5100,25500
+2021-08-02,Smartphone,Cell Phone,Meera Joshi,Chennai,8,19220,153760
+2021-08-02,Tablet,Tablet,Rahul Mehta,Bengaluru,5,15040,75200
+2021-08-02,Smartphone,Cell Phone,Priya Patel,Ahmedabad,1,18840,18840
+2021-08-03,Smartphone,Cell Phone,Karan Singh,Delhi,2,17830,35660
+2021-08-03,Wired Earphones,Headphone,Rahul Mehta,Kolkata,3,650,1950
+2021-08-03,Headphones,Headphone,Ananya Iyer,Bengaluru,1,1880,1880
+2021-08-03,Power Bank,Accessories,Ananya Iyer,Chennai,5,1260,6300
+2021-08-03,Smartphone,Cell Phone,Vikram Rao,Surat,3,17160,51480
+2021-08-03,Smartwatch,Wearable,Ananya Iyer,Jaipur,5,5210,26050
+2021-08-04,Feature Phone,Cell Phone,Neha Desai,Bengaluru,8,2490,19920
+2021-08-04,Bluetooth Speaker,Headphone,Priya Patel,Kolkata,3,2660,7980
+2021-08-04,Power Bank,Accessories,Karan Singh,Ahmedabad,1,1230,1230
+2021-08-04,Wired Earphones,Headphone,Priya Patel,Surat,4,690,2760
+2021-08-04,Smartphone,Cell Phone,Karan Singh,Jaipur,3,18170,54510
+2021-08-05,Bluetooth Speaker,Headphone,Vikram Rao,Jaipur,8,2320,18560
+2021-08-05,Smartphone,Cell Phone,Meera Joshi,Chennai,3,17820,53460
+2021-08-05,Laptop,Laptop,Vikram Rao,Kolkata,1,44150,44150
+2021-08-06,Headphones,Headphone,Neha Desai,Mumbai,3,1670,5010
+2021-08-06,Smartwatch,Wearable,Ananya Iyer,Ahmedabad,1,5590,5590
+2021-08-07,Bluetooth Speaker,Headphone,Aarav Shah,Kolkata,4,2740,10960
+2021-08-07,Headphones,Headphone,Vikram Rao,Delhi,5,1890,9450
+2021-08-07,Feature Phone,Cell Phone,Aarav Shah,Pune,4,2680,10720
+2021-08-08,Power Bank,Accessories,Ananya Iyer,Bengaluru,8,1160,9280
+2021-08-08,Power Bank,Accessories,Meera Joshi,Kolkata,2,1180,2360
+2021-08-08,Wired Earphones,Headphone,Vikram Rao,Jaipur,2,720,1440
+2021-08-08,Power Bank,Accessories,Meera Joshi,Chennai,3,1160,3480
+2021-08-08,Gaming Laptop,Laptop,Priya Patel,Jaipur,3,63270,189810
+2021-08-09,Headphones,Headphone,Neha Desai,Hyderabad,4,1920,7680
+2021-08-09,Smartwatch,Wearable,Aarav Shah,Ahmedabad,3,5780,17340
+2021-08-10,Smartwatch,Wearable,Rahul Mehta,Jaipur,3,5620,16860
+2021-08-10,Smartwatch,Wearable,Priya Patel,Jaipur,2,5950,11900
+2021-08-11,Headphones,Headphone,Ananya Iyer,Surat,3,1780,5340
+2021-08-11,Laptop,Laptop,Priya Patel,Pune,3,39080,117240
+2021-08-11,Smartwatch,Wearable,Meera Joshi,Jaipur,3,5670,17010
+2021-08-11,Smartphone,Cell Phone,Ananya Iyer,Mumbai,4,19270,77080
+2021-08-12,Feature Phone,Cell Phone,Meera Joshi,Surat,6,2430,14580
+2021-08-12,Bluetooth Speaker,Headphone,Priya Patel,Delhi,5,2740,13700
+2021-08-12,Power Bank,Accessories,Aarav Shah,Ahmedabad,2,1110,2220
+2021-08-13,Laptop,Laptop,Meera Joshi,Kolkata,1,43480,43480
+2021-08-13,Wired Earphones,Headphone,Ananya Iyer,Bengaluru,2,750,1500
+2021-08-13,Smartphone,Cell Phone,Vikram Rao,Jaipur,8,17690,141520
+2021-08-13,Laptop,Laptop,Priya Patel,Ahmedabad,4,43630,174520
+2021-08-13,Headphones,Headphone,Aarav Shah,Kolkata,2,1860,3720
+2021-08-13,Laptop,Laptop,Rahul Mehta,Ahmedabad,5,38940,194700
+2021-08-14,Smartphone,Cell Phone,Aarav Shah,Surat,3,17310,51930
+2021-08-14,Smartphone,Cell Phone,Vikram Rao,Delhi,2,18350,36700
+2021-08-14,Headphones,Headphone,Vikram Rao,Bengaluru,1,1710,1710
+2021-08-14,Wired Earphones,Headphone,Karan Singh,Surat,1,760,760
+2021-08-14,Gaming Laptop,Laptop,Meera Joshi,Bengaluru,1,67090,67090
+2021-08-14,Smartwatch,Wearable,Neha Desai,Chennai,4,5990,23960
+2021-08-14,Tablet,Tablet,Ananya Iyer,Mumbai,6,15470,92820
+2021-08-14,Power Bank,Accessories,Rahul Mehta,Surat,3,1240,3720
+2021-08-14,Smartphone,Cell Phone,Vikram Rao,Chennai,4,16950,67800
+2021-08-14,Power Bank,Accessories,Aarav Shah,Mumbai,8,1270,10160
+2021-08-14,Smartphone,Cell Phone,Ananya Iyer,Hyderabad,1,19270,19270
+2021-08-15,Smartphone,Cell Phone,Meera Joshi,Kolkata,2,18840,37680
+2021-08-15,Gaming Laptop,Laptop,Meera Joshi,Jaipur,6,66900,401400
+2021-08-15,Smartphone,Cell Phone,Aarav Shah,Delhi,3,18400,55200
+2021-08-16,Bluetooth Speaker,Headphone,Vikram Rao,Hyderabad,2,2580,5160
+2021-08-16,Bluetooth Speaker,Headphone,Vikram Rao,Ahmedabad,1,2570,2570
+2021-08-16,Bluetooth Speaker,Headphone,Aarav Shah,Hyderabad,6,2300,13800
+2021-08-16,Smartphone,Cell Phone,Rahul Mehta,Surat,1,17090,17090
+2021-08-16,Laptop,Laptop,Rahul Mehta,Kolkata,1,45730,45730
+2021-08-17,Wired Earphones,Headphone,Ananya Iyer,Delhi,6,760,4560
+2021-08-17,Bluetooth Speaker,Headphone,Priya Patel,Bengaluru,6,2420,14520
+2021-08-17,Smartphone,Cell Phone,Vikram Rao,Mumbai,3,17920,53760
+2021-08-17,Bluetooth Speaker,Headphone,Neha Desai,Delhi,2,2670,5340
+2021-08-18,Wired Earphones,Headphone,Meera Joshi,Hyderabad,2,690,1380
+2021-08-18,Smartphone,Cell Phone,Priya Patel,Mumbai,4,17870,71480
+2021-08-18,Tablet,Tablet,Aarav Shah,Surat,1,15140,15140
+2021-08-19,Laptop,Laptop,Aarav Shah,Bengaluru,1,38880,38880
+2021-08-19,Smartwatch,Wearable,Meera Joshi,Ahmedabad,3,5680,17040
+2021-08-19,Smartphone,Cell Phone,Vikram Rao,Bengaluru,4,17010,68040
+2021-08-19,Power Bank,Accessories,Vikram Rao,Chennai,5,1130,5650
+2021-08-19,Gaming Laptop,Laptop,Rahul Mehta,Bengaluru,5,67050,335250
+2021-08-19,Smartphone,Cell Phone,Meera Joshi,Ahmedabad,3,16970,50910
+2021-08-19,Wired Earphones,Headphone,Priya Patel,Chennai,6,750,4500
+2021-08-20,Gaming Laptop,Laptop,Vikram Rao,Jaipur,8,70090,560720
+2021-08-20,Laptop,Laptop,Rahul Mehta,Kolkata,5,45470,227350
+2021-08-20,Laptop,Laptop,Priya Patel,Bengaluru,1,42480,42480
+2021-08-20,Headphones,Headphone,Neha Desai,Surat,2,1740,3480
+2021-08-21,Tablet,Tablet,Priya Patel,Chennai,3,15010,45030
+2021-08-21,Power Bank,Accessories,Meera Joshi,Delhi,1,1230,1230
+2021-08-21,Gaming Laptop,Laptop,Meera Joshi,Mumbai,2,60020,120040
+2021-08-22,Feature Phone,Cell Phone,Rahul Mehta,Bengaluru,2,2710,5420
+2021-08-22,Bluetooth Speaker,Headphone,Rahul Mehta,Bengaluru,2,2730,5460
+2021-08-22,Headphones,Headphone,Vikram Rao,Pune,1,1700,1700
+2021-08-22,Laptop,Laptop,Rahul Mehta,Mumbai,1,41570,41570
+2021-08-23,Gaming Laptop,Laptop,Priya Patel,Hyderabad,2,64950,129900
+2021-08-23,Laptop,Laptop,Priya Patel,Ahmedabad,2,45670,91340
+2021-08-23,Bluetooth Speaker,Headphone,Rahul Mehta,Mumbai,3,2580,7740
+2021-08-24,Bluetooth Speaker,Headphone,Karan Singh,Jaipur,3,2580,7740
+2021-08-24,Bluetooth Speaker,Headphone,Priya Patel,Pune,8,2670,21360
+2021-08-24,Headphones,Headphone,Karan Singh,Kolkata,2,1930,3860
+2021-08-24,Smartphone,Cell Phone,Karan Singh,Kolkata,3,19270,57810
+2021-08-24,Smartphone,Cell Phone,Ananya Iyer,Jaipur,10,17760,177600
+2021-08-24,Smartwatch,Wearable,Karan Singh,Hyderabad,4,5820,23280
+2021-08-24,Smartphone,Cell Phone,Aarav Shah,Jaipur,2,16840,33680
+2021-08-25,Headphones,Headphone,Meera Joshi,Jaipur,3,1790,5370
+2021-08-25,Tablet,Tablet,Vikram Rao,Chennai,5,14080,70400
+2021-08-25,Wired Earphones,Headphone,Priya Patel,Pune,10,750,7500
+2021-08-25,Smartphone,Cell Phone,Meera Joshi,Chennai,4,18630,74520
+2021-08-25,Headphones,Headphone,Ananya Iyer,Mumbai,2,1730,3460
+2021-08-25,Smartphone,Cell Phone,Vikram Rao,Chennai,1,17620,17620
+2021-08-25,Headphones,Headphone,Aarav Shah,Bengaluru,8,1700,13600
+2021-08-25,Wired Earphones,Headphone,Ananya Iyer,Surat,8,690,5520
+2021-08-27,Bluetooth Speaker,Headphone,Ananya Iyer,Bengaluru,2,2600,5200
+2021-08-27,Headphones,Headphone,Neha Desai,Delhi,2,1760,3520
+2021-08-27,Bluetooth Speaker,Headphone,Neha Desai,Delhi,1,2580,2580
+2021-08-27,Bluetooth Speaker,Headphone,Vikram Rao,Chennai,1,2430,2430
+2021-08-27,Laptop,Laptop,Karan Singh,Kolkata,4,43640,174560
+2021-08-27,Feature Phone,Cell Phone,Neha Desai,Jaipur,3,2620,7860
+2021-08-28,Wired Earphones,Headphone,Meera Joshi,Ahmedabad,10,690,6900
+2021-08-28,Power Bank,Accessories,Meera Joshi,Chennai,2,1210,2420
+2021-08-28,Tablet,Tablet,Ananya Iyer,Mumbai,2,15170,30340
+2021-08-28,Laptop,Laptop,Priya Patel,Hyderabad,5,44900,224500
+2021-08-29,Wired Earphones,Headphone,Neha Desai,Kolkata,1,720,720
+2021-08-29,Smartphone,Cell Phone,Vikram Rao,Mumbai,3,17720,53160
+2021-08-29,Bluetooth Speaker,Headphone,Rahul Mehta,Mumbai,1,2320,2320
+2021-08-29,Power Bank,Accessories,Vikram Rao,Surat,6,1300,7800
+2021-08-29,Headphones,Headphone,Rahul Mehta,Kolkata,10,1760,17600
+2021-08-30,Tablet,Tablet,Aarav Shah,Ahmedabad,4,14610,58440
+2021-08-30,Headphones,Headphone,Neha Desai,Ahmedabad,2,1910,3820
+2021-08-31,Gaming Laptop,Laptop,Aarav Shah,Ahmedabad,3,65770,197310
+2021-08-31,Smartwatch,Wearable,Rahul Mehta,Surat,6,5480,32880
+2021-09-01,Laptop,Laptop,Rahul Mehta,Jaipur,2,40870,81740
+2021-09-01,Laptop,Laptop,Rahul Mehta,Chennai,4,43850,175400
+2021-09-01,Headphones,Headphone,Neha Desai,Hyderabad,2,1860,3720
+2021-09-01,Wired Earphones,Headphone,Vikram Rao,Jaipur,2,680,1360
+2021-09-02,Headphones,Headphone,Rahul Mehta,Surat,3,1750,5250
+2021-09-02,Bluetooth Speaker,Headphone,Rahul Mehta,Delhi,2,2630,5260
+2021-09-02,Headphones,Headphone,Karan Singh,Bengaluru,4,1690,6760
+2021-09-02,Bluetooth Speaker,Headphone,Ananya Iyer,Surat,5,2680,13400
+2021-09-02,Smartphone,Cell Phone,Ananya Iyer,Delhi,2,17930,35860
+2021-09-02,Laptop,Laptop,Meera Joshi,Chennai,8,43910,351280
+2021-09-03,Smartphone,Cell Phone,Vikram Rao,Hyderabad,2,18050,36100
+2021-09-03,Smartphone,Cell Phone,Ananya Iyer,Bengaluru,4,17400,69600
+2021-09-03,Feature Phone,Cell Phone,Rahul Mehta,Chennai,2,2690,5380
+2021-09-03,Feature Phone,Cell Phone,Rahul Mehta,Surat,1,2480,2480
+2021-09-03,Gaming Laptop,Laptop,Aarav Shah,Mumbai,3,64620,193860
+2021-09-04,Wired Earphones,Headphone,Rahul Mehta,Surat,1,690,690
+2021-09-04,Smartwatch,Wearable,Meera Joshi,Jaipur,4,5630,22520
+2021-09-04,Feature Phone,Cell Phone,Priya Patel,Delhi,2,2430,4860
+2021-09-04,Laptop,Laptop,Vikram Rao,Mumbai,6,38800,232800
+2021-09-04,Gaming Laptop,Laptop,Karan Singh,Delhi,4,71400,285600
+2021-09-04,Gaming Laptop,Laptop,Meera Joshi,Pune,6,64800,388800
+2021-09-04,Headphones,Headphone,Rahul Mehta,Surat,3,1730,5190
+2021-09-05,Gaming Laptop,Laptop,Neha Desai,Chennai,4,63600,254400
+2021-09-05,Laptop,Laptop,Ananya Iyer,Pune,2,43730,87460
+2021-09-05,Laptop,Laptop,Neha Desai,Kolkata,8,44840,358720
+2021-09-06,Laptop,Laptop,Ananya Iyer,Jaipur,3,43500,130500
+2021-09-06,Headphones,Headphone,Rahul Mehta,Chennai,6,1970,11820
+2021-09-06,Headphones,Headphone,Vikram Rao,Hyderabad,1,1820,1820
+2021-09-06,Headphones,Headphone,Karan Singh,Kolkata,10,1830,18300
+2021-09-07,Wired Earphones,Headphone,Neha Desai,Delhi,1,710,710
+2021-09-07,Bluetooth Speaker,Headphone,Karan Singh,Mumbai,6,2550,15300
+2021-09-08,Headphones,Headphone,Karan Singh,Jaipur,2,1680,3360
+2021-09-08,Bluetooth Speaker,Headphone,Rahul Mehta,Kolkata,4,2350,9400
+2021-09-08,Gaming Laptop,Laptop,Aarav Shah,Jaipur,6,63830,382980
+2021-09-08,Gaming Laptop,Laptop,Vikram Rao,Jaipur,4,68100,272400
+2021-09-09,Tablet,Tablet,Rahul Mehta,Chennai,2,13810,27620
+2021-09-09,Wired Earphones,Headphone,Priya Patel,Kolkata,2,770,1540
+2021-09-10,Headphones,Headphone,Vikram Rao,Ahmedabad,2,1930,3860
+2021-09-10,Headphones,Headphone,Neha Desai,Kolkata,5,1900,9500
+2021-09-10,Laptop,Laptop,Vikram Rao,Ahmedabad,3,42960,128880
+2021-09-10,Smartphone,Cell Phone,Vikram Rao,Chennai,10,16800,168000
+2021-09-10,Feature Phone,Cell Phone,Vikram Rao,Ahmedabad,1,2680,2680
+2021-09-11,Smartphone,Cell Phone,Meera Joshi,Mumbai,3,18380,55140
+2021-09-11,Smartwatch,Wearable,Vikram Rao,Mumbai,3,5600,16800
+2021-09-12,Laptop,Laptop,Neha Desai,Surat,1,45520,45520
+2021-09-12,Tablet,Tablet,Priya Patel,Kolkata,4,14300,57200
+2021-09-12,Smartphone,Cell Phone,Ananya Iyer,Kolkata,5,17330,86650
+2021-09-12,Headphones,Headphone,Vikram Rao,Mumbai,3,1810,5430
+2021-09-12,Smartphone,Cell Phone,Vikram Rao,Kolkata,2,17200,34400
+2021-09-13,Gaming Laptop,Laptop,Ananya Iyer,Bengaluru,10,66620,666200
+2021-09-13,Tablet,Tablet,Rahul Mehta,Ahmedabad,2,16340,32680
+2021-09-13,Bluetooth Speaker,Headphone,Meera Joshi,Kolkata,6,2690,16140
+2021-09-14,Power Bank,Accessories,Meera Joshi,Surat,3,1120,3360
+2021-09-14,Smartphone,Cell Phone,Priya Patel,Surat,2,19310,38620
+2021-09-14,Smartphone,Cell Phone,Vikram Rao,Delhi,3,18010,54030
+2021-09-14,Laptop,Laptop,Rahul Mehta,Mumbai,4,42870,171480
+2021-09-14,Headphones,Headphone,Meera Joshi,Pune,1,1870,1870
+2021-09-14,Smartphone,Cell Phone,Priya Patel,Hyderabad,2,17450,34900
+2021-09-14,Tablet,Tablet,Karan Singh,Surat,2,16340,32680
+2021-09-14,Tablet,Tablet,Vikram Rao,Hyderabad,5,14210,71050
+2021-09-14,Power Bank,Accessories,Neha Desai,Delhi,5,1280,6400
+2021-09-15,Feature Phone,Cell Phone,Meera Joshi,Ahmedabad,3,2600,7800
+2021-09-15,Power Bank,Accessories,Karan Singh,Bengaluru,3,1110,3330
+2021-09-15,Headphones,Headphone,Ananya Iyer,Pune,1,1810,1810
+2021-09-15,Headphones,Headphone,Aarav Shah,Bengaluru,2,1860,3720
+2021-09-15,Wired Earphones,Headphone,Neha Desai,Hyderabad,3,670,2010
+2021-09-15,Laptop,Laptop,Karan Singh,Pune,10,41490,414900
+2021-09-15,Tablet,Tablet,Rahul Mehta,Bengaluru,5,14590,72950
+2021-09-15,Headphones,Headphone,Rahul Mehta,Jaipur,2,1780,3560
+2021-09-15,Wired Earphones,Headphone,Aarav Shah,Jaipur,5,770,3850
+2021-09-16,Gaming Laptop,Laptop,Neha Desai,Bengaluru,3,67940,203820
+2021-09-16,Headphones,Headphone,Rahul Mehta,Ahmedabad,4,1690,6760
+2021-09-16,Feature Phone,Cell Phone,Neha Desai,Hyderabad,1,2600,2600
+2021-09-16,Laptop,Laptop,Rahul Mehta,Mumbai,3,42240,126720
+2021-09-16,Laptop,Laptop,Karan Singh,Pune,2,39430,78860
+2021-09-16,Gaming Laptop,Laptop,Neha Desai,Jaipur,6,70000,420000
+2021-09-17,Power Bank,Accessories,Neha Desai,Hyderabad,4,1190,4760
+2021-09-17,Headphones,Headphone,Neha Desai,Kolkata,2,1780,3560
+2021-09-17,Smartphone,Cell Phone,Ananya Iyer,Hyderabad,1,18140,18140
+2021-09-17,Smartwatch,Wearable,Aarav Shah,Kolkata,10,5910,59100
+2021-09-18,Feature Phone,Cell Phone,Priya Patel,Chennai,4,2650,10600
+2021-09-18,Headphones,Headphone,Vikram Rao,Delhi,5,1900,9500
+2021-09-19,Wired Earphones,Headphone,Ananya Iyer,Jaipur,10,680,6800
+2021-09-19,Gaming Laptop,Laptop,Meera Joshi,Delhi,1,68240,68240
+2021-09-19,Smartwatch,Wearable,Aarav Shah,Delhi,2,5370,10740
+2021-09-19,Power Bank,Accessories,Priya Patel,Surat,4,1250,5000
+2021-09-20,Smartphone,Cell Phone,Karan Singh,Chennai,4,19370,77480
+2021-09-20,Bluetooth Speaker,Headphone,Ananya Iyer,Bengaluru,5,2720,13600
+2021-09-20,Laptop,Laptop,Meera Joshi,Ahmedabad,5,40650,203250
+2021-09-21,Headphones,Headphone,Karan Singh,Delhi,1,1880,1880
+2021-09-21,Smartphone,Cell Phone,Priya Patel,Chennai,1,19530,19530
+2021-09-21,Bluetooth Speaker,Headphone,Ananya Iyer,Bengaluru,8,2540,20320
+2021-09-21,Bluetooth Speaker,Headphone,Vikram Rao,Chennai,3,2370,7110
+2021-09-21,Feature Phone,Cell Phone,Vikram Rao,Hyderabad,1,2380,2380
+2021-09-21,Laptop,Laptop,Meera Joshi,Ahmedabad,3,43080,129240
+2021-09-22,Laptop,Laptop,Karan Singh,Kolkata,6,38860,233160
+2021-09-22,Smartwatch,Wearable,Karan Singh,Surat,3,5400,16200
+2021-09-22,Laptop,Laptop,Karan Singh,Bengaluru,8,45040,360320
+2021-09-23,Laptop,Laptop,Rahul Mehta,Pune,1,41180,41180
+2021-09-23,Feature Phone,Cell Phone,Neha Desai,Hyderabad,2,2420,4840
+2021-09-23,Headphones,Headphone,Aarav Shah,Mumbai,8,1840,14720
+2021-09-23,Smartwatch,Wearable,Vikram Rao,Hyderabad,8,5160,41280
+2021-09-23,Headphones,Headphone,Meera Joshi,Surat,8,1770,14160
+2021-09-23,Smartphone,Cell Phone,Aarav Shah,Mumbai,1,16760,16760
+2021-09-24,Headphones,Headphone,Aarav Shah,Surat,6,1840,11040
+2021-09-24,Tablet,Tablet,Neha Desai,Surat,10,14570,145700
+2021-09-24,Smartwatch,Wearable,Aarav Shah,Chennai,3,5730,17190
+2021-09-24,Feature Phone,Cell Phone,Aarav Shah,Pune,1,2650,2650
+2021-09-24,Power Bank,Accessories,Priya Patel,Surat,3,1120,3360
+2021-09-25,Laptop,Laptop,Priya Patel,Kolkata,3,40120,120360
+2021-09-25,Smartphone,Cell Phone,Priya Patel,Ahmedabad,8,19310,154480
+2021-09-25,Bluetooth Speaker,Headphone,Vikram Rao,Ahmedabad,6,2620,15720
+2021-09-25,Smartphone,Cell Phone,Neha Desai,Pune,5,19180,95900
+2021-09-25,Headphones,Headphone,Ananya Iyer,Bengaluru,2,1910,3820
+2021-09-25,Power Bank,Accessories,Vikram Rao,Kolkata,2,1250,2500
+2021-09-26,Feature Phone,Cell Phone,Priya Patel,Mumbai,2,2540,5080
+2021-09-26,Wired Earphones,Headphone,Vikram Rao,Delhi,2,720,1440
+2021-09-26,Smartwatch,Wearable,Aarav Shah,Hyderabad,1,5370,5370
+2021-09-26,Power Bank,Accessories,Karan Singh,Chennai,3,1270,3810
+2021-09-26,Smartwatch,Wearable,Priya Patel,Delhi,1,6030,6030
+2021-09-27,Wired Earphones,Headphone,Meera Joshi,Surat,2,650,1300
+2021-09-27,Smartphone,Cell Phone,Rahul Mehta,Jaipur,2,19590,39180
+2021-09-27,Gaming Laptop,Laptop,Aarav Shah,Hyderabad,6,70600,423600
+2021-09-27,Smartwatch,Wearable,Meera Joshi,Pune,2,5720,11440
+2021-09-27,Smartwatch,Wearable,Priya Patel,Jaipur,2,5200,10400
+2021-09-28,Laptop,Laptop,Rahul Mehta,Pune,4,41390,165560
+2021-09-28,Bluetooth Speaker,Headphone,Meera Joshi,Chennai,8,2630,21040
+2021-09-28,Headphones,Headphone,Neha Desai,Jaipur,6,1680,10080
+2021-09-28,Smartphone,Cell Phone,Karan Singh,Chennai,5,19350,96750
+2021-09-28,Headphones,Headphone,Karan Singh,Delhi,5,1830,9150
+2021-09-28,Tablet,Tablet,Rahul Mehta,Pune,3,14300,42900
+2021-09-28,Smartwatch,Wearable,Meera Joshi,Hyderabad,2,5280,10560
+2021-09-29,Smartwatch,Wearable,Meera Joshi,Bengaluru,1,5760,5760
+2021-09-29,Headphones,Headphone,Priya Patel,Pune,2,1790,3580
+2021-09-29,Smartwatch,Wearable,Neha Desai,Delhi,2,6010,12020
+2021-09-29,Headphones,Headphone,Karan Singh,Delhi,4,1840,7360
+2021-09-30,Bluetooth Speaker,Headphone,Meera Joshi,Chennai,3,2580,7740
+2021-09-30,Smartwatch,Wearable,Meera Joshi,Surat,6,5730,34380
+2021-09-30,Tablet,Tablet,Meera Joshi,Surat,4,15830,63320
+2021-09-30,Tablet,Tablet,Rahul Mehta,Pune,4,14760,59040
+2021-09-30,Headphones,Headphone,Aarav Shah,Chennai,4,1860,7440
+2021-09-30,Laptop,Laptop,Karan Singh,Chennai,3,42310,126930
+2021-09-30,Smartphone,Cell Phone,Ananya Iyer,Delhi,8,17420,139360
+2021-10-01,Smartphone,Cell Phone,Ananya Iyer,Hyderabad,3,18270,54810
+2021-10-01,Power Bank,Accessories,Karan Singh,Mumbai,5,1130,5650
+2021-10-01,Bluetooth Speaker,Headphone,Rahul Mehta,Chennai,4,2470,9880
+2021-10-02,Tablet,Tablet,Aarav Shah,Ahmedabad,1,16280,16280
+2021-10-02,Bluetooth Speaker,Headphone,Aarav Shah,Mumbai,8,2530,20240
+2021-10-02,Feature Phone,Cell Phone,Vikram Rao,Surat,3,2610,7830
+2021-10-02,Smartwatch,Wearable,Aarav Shah,Bengaluru,2,5960,11920
+2021-10-02,Headphones,Headphone,Priya Patel,Chennai,4,1800,7200
+2021-10-03,Smartphone,Cell Phone,Aarav Shah,Kolkata,4,17730,70920
+2021-10-03,Smartphone,Cell Phone,Aarav Shah,Chennai,1,18420,18420
+2021-10-03,Wired Earphones,Headphone,Meera Joshi,Delhi,4,690,2760
+2021-10-03,Smartphone,Cell Phone,Neha Desai,Surat,1,16870,16870
+2021-10-04,Headphones,Headphone,Meera Joshi,Jaipur,3,1800,5400
+2021-10-04,Tablet,Tablet,Neha Desai,Kolkata,6,15220,91320
+2021-10-04,Laptop,Laptop,Ananya Iyer,Jaipur,1,43460,43460
+2021-10-05,Bluetooth Speaker,Headphone,Neha Desai,Bengaluru,4,2720,10880
+2021-10-05,Smartphone,Cell Phone,Priya Patel,Chennai,2,18490,36980
+2021-10-05,Smartwatch,Wearable,Aarav Shah,Delhi,4,5130,20520
+2021-10-05,Bluetooth Speaker,Headphone,Priya Patel,Chennai,6,2370,14220
+2021-10-05,Laptop,Laptop,Karan Singh,Jaipur,4,44400,177600
+2021-10-06,Bluetooth Speaker,Headphone,Priya Patel,Jaipur,8,2410,19280
+2021-10-06,Smartwatch,Wearable,Meera Joshi,Jaipur,5,5270,26350
+2021-10-07,Smartphone,Cell Phone,Vikram Rao,Surat,6,19240,115440
+2021-10-07,Wired Earphones,Headphone,Neha Desai,Delhi,3,740,2220
+2021-10-07,Laptop,Laptop,Aarav Shah,Bengaluru,6,45510,273060
+2021-10-07,Tablet,Tablet,Rahul Mehta,Jaipur,2,14020,28040
+2021-10-07,Laptop,Laptop,Meera Joshi,Chennai,10,42800,428000
+2021-10-07,Bluetooth Speaker,Headphone,Ananya Iyer,Bengaluru,5,2430,12150
+2021-10-08,Laptop,Laptop,Karan Singh,Delhi,5,42640,213200
+2021-10-08,Gaming Laptop,Laptop,Rahul Mehta,Jaipur,2,70710,141420
+2021-10-08,Gaming Laptop,Laptop,Neha Desai,Mumbai,5,71380,356900
+2021-10-08,Headphones,Headphone,Ananya Iyer,Jaipur,1,1880,1880
+2021-10-08,Headphones,Headphone,Meera Joshi,Mumbai,2,1670,3340
+2021-10-08,Smartphone,Cell Phone,Meera Joshi,Surat,3,17450,52350
+2021-10-09,Feature Phone,Cell Phone,Vikram Rao,Bengaluru,2,2500,5000
+2021-10-09,Headphones,Headphone,Vikram Rao,Hyderabad,4,1920,7680
+2021-10-09,Gaming Laptop,Laptop,Aarav Shah,Jaipur,2,63560,127120
+2021-10-10,Laptop,Laptop,Priya Patel,Kolkata,2,39320,78640
+2021-10-10,Wired Earphones,Headphone,Priya Patel,Delhi,2,690,1380
+2021-10-10,Laptop,Laptop,Meera Joshi,Delhi,1,43210,43210
+2021-10-11,Power Bank,Accessories,Priya Patel,Surat,3,1250,3750
+2021-10-11,Smartphone,Cell Phone,Aarav Shah,Pune,4,17100,68400
+2021-10-11,Headphones,Headphone,Aarav Shah,Surat,2,1680,3360
+2021-10-11,Smartphone,Cell Phone,Aarav Shah,Mumbai,3,19020,57060
+2021-10-11,Power Bank,Accessories,Rahul Mehta,Chennai,2,1270,2540
+2021-10-12,Bluetooth Speaker,Headphone,Vikram Rao,Bengaluru,3,2370,7110
+2021-10-12,Smartwatch,Wearable,Ananya Iyer,Jaipur,5,5950,29750
+2021-10-12,Headphones,Headphone,Karan Singh,Pune,4,1970,7880
+2021-10-12,Headphones,Headphone,Neha Desai,Jaipur,2,1950,3900
+2021-10-12,Tablet,Tablet,Vikram Rao,Mumbai,4,14360,57440
+2021-10-13,Bluetooth Speaker,Headphone,Neha Desai,Kolkata,2,2750,5500
+2021-10-13,Laptop,Laptop,Meera Joshi,Delhi,4,39650,158600
+2021-10-13,Laptop,Laptop,Neha Desai,Mumbai,2,41190,82380
+2021-10-13,Feature Phone,Cell Phone,Karan Singh,Hyderabad,1,2460,2460
+2021-10-13,Smartwatch,Wearable,Meera Joshi,Kolkata,2,5250,10500
+2021-10-14,Smartwatch,Wearable,Vikram Rao,Pune,1,5410,5410
+2021-10-14,Feature Phone,Cell Phone,Aarav Shah,Mumbai,3,2670,8010
+2021-10-14,Power Bank,Accessories,Karan Singh,Jaipur,1,1200,1200
+2021-10-14,Laptop,Laptop,Priya Patel,Surat,5,39980,199900
+2021-10-14,Bluetooth Speaker,Headphone,Meera Joshi,Chennai,3,2470,7410
+2021-10-14,Smartphone,Cell Phone,Karan Singh,Jaipur,1,19680,19680
+2021-10-15,Smartwatch,Wearable,Ananya Iyer,Surat,3,5580,16740
+2021-10-15,Headphones,Headphone,Aarav Shah,Bengaluru,3,1910,5730
+2021-10-15,Power Bank,Accessories,Priya Patel,Kolkata,4,1150,4600
+2021-10-15,Smartphone,Cell Phone,Karan Singh,Ahmedabad,3,17670,53010
+2021-10-16,Headphones,Headphone,Vikram Rao,Hyderabad,3,1760,5280
+2021-10-16,Power Bank,Accessories,Ananya Iyer,Bengaluru,5,1260,6300
+2021-10-16,Tablet,Tablet,Aarav Shah,Delhi,1,15950,15950
+2021-10-16,Tablet,Tablet,Ananya Iyer,Kolkata,3,13970,41910
+2021-10-17,Laptop,Laptop,Ananya Iyer,Bengaluru,8,41300,330400
+2021-10-17,Smartphone,Cell Phone,Karan Singh,Mumbai,1,19100,19100
+2021-10-17,Smartphone,Cell Phone,Meera Joshi,Jaipur,3,18410,55230
+2021-10-17,Laptop,Laptop,Karan Singh,Mumbai,1,46160,46160
+2021-10-17,Tablet,Tablet,Aarav Shah,Ahmedabad,2,16030,32060
+2021-10-17,Feature Phone,Cell Phone,Karan Singh,Delhi,4,2400,9600
+2021-10-18,Bluetooth Speaker,Headphone,Neha Desai,Hyderabad,3,2410,7230
+2021-10-18,Gaming Laptop,Laptop,Priya Patel,Ahmedabad,4,61250,245000
+2021-10-19,Smartwatch,Wearable,Karan Singh,Bengaluru,2,5600,11200
+2021-10-19,Smartwatch,Wearable,Rahul Mehta,Delhi,1,6010,6010
+2021-10-19,Wired Earphones,Headphone,Meera Joshi,Mumbai,3,760,2280
+2021-10-19,Laptop,Laptop,Aarav Shah,Jaipur,3,42490,127470
+2021-10-19,Gaming Laptop,Laptop,Rahul Mehta,Surat,4,60770,243080
+2021-10-20,Headphones,Headphone,Rahul Mehta,Kolkata,1,1680,1680
+2021-10-20,Gaming Laptop,Laptop,Rahul Mehta,Hyderabad,6,67890,407340
+2021-10-20,Smartwatch,Wearable,Neha Desai,Mumbai,2,5290,10580
+2021-10-20,Laptop,Laptop,Ananya Iyer,Jaipur,1,39750,39750
+2021-10-20,Bluetooth Speaker,Headphone,Vikram Rao,Pune,1,2730,2730
+2021-10-20,Headphones,Headphone,Rahul Mehta,Bengaluru,2,1860,3720
+2021-10-20,Bluetooth Speaker,Headphone,Karan Singh,Mumbai,2,2640,5280
+2021-10-21,Smartphone,Cell Phone,Karan Singh,Ahmedabad,5,16700,83500
+2021-10-21,Bluetooth Speaker,Headphone,Ananya Iyer,Hyderabad,2,2630,5260
+2021-10-21,Tablet,Tablet,Vikram Rao,Surat,1,15780,15780
+2021-10-21,Laptop,Laptop,Karan Singh,Pune,1,43430,43430
+2021-10-21,Smartphone,Cell Phone,Priya Patel,Pune,1,18900,18900
+2021-10-21,Smartwatch,Wearable,Vikram Rao,Chennai,4,5520,22080
+2021-10-22,Smartphone,Cell Phone,Rahul Mehta,Hyderabad,10,18520,185200
+2021-10-22,Laptop,Laptop,Neha Desai,Jaipur,5,39570,197850
+2021-10-22,Laptop,Laptop,Aarav Shah,Pune,1,40060,40060
+2021-10-22,Headphones,Headphone,Meera Joshi,Ahmedabad,2,1820,3640
+2021-10-22,Tablet,Tablet,Priya Patel,Ahmedabad,5,15170,75850
+2021-10-23,Headphones,Headphone,Meera Joshi,Chennai,2,1720,3440
+2021-10-23,Smartwatch,Wearable,Meera Joshi,Chennai,2,5640,11280
+2021-10-23,Feature Phone,Cell Phone,Meera Joshi,Ahmedabad,2,2390,4780
+2021-10-24,Laptop,Laptop,Ananya Iyer,Jaipur,6,42630,255780
+2021-10-25,Bluetooth Speaker,Headphone,Neha Desai,Ahmedabad,5,2570,12850
+2021-10-25,Smartphone,Cell Phone,Aarav Shah,Surat,2,16820,33640
+2021-10-25,Wired Earphones,Headphone,Meera Joshi,Bengaluru,4,660,2640
+2021-10-25,Gaming Laptop,Laptop,Priya Patel,Jaipur,1,66060,66060
+2021-10-25,Laptop,Laptop,Aarav Shah,Pune,5,43510,217550
+2021-10-25,Gaming Laptop,Laptop,Vikram Rao,Bengaluru,1,70370,70370
+2021-10-26,Feature Phone,Cell Phone,Karan Singh,Pune,2,2350,4700
+2021-10-26,Smartphone,Cell Phone,Meera Joshi,Surat,1,17230,17230
+2021-10-26,Bluetooth Speaker,Headphone,Karan Singh,Hyderabad,4,2400,9600
+2021-10-27,Tablet,Tablet,Neha Desai,Surat,5,14660,73300
+2021-10-27,Smartwatch,Wearable,Priya Patel,Hyderabad,3,5100,15300
+2021-10-27,Laptop,Laptop,Neha Desai,Chennai,1,42620,42620
+2021-10-27,Smartphone,Cell Phone,Vikram Rao,Hyderabad,3,17470,52410
+2021-10-28,Feature Phone,Cell Phone,Priya Patel,Ahmedabad,1,2410,2410
+2021-10-28,Bluetooth Speaker,Headphone,Karan Singh,Surat,2,2520,5040
+2021-10-28,Headphones,Headphone,Priya Patel,Surat,4,1960,7840
+2021-10-29,Smartphone,Cell Phone,Karan Singh,Mumbai,2,18970,37940
+2021-10-29,Laptop,Laptop,Meera Joshi,Mumbai,2,45290,90580
+2021-10-29,Headphones,Headphone,Karan Singh,Jaipur,4,1720,6880
+2021-10-29,Bluetooth Speaker,Headphone,Aarav Shah,Mumbai,1,2450,2450
+2021-10-29,Headphones,Headphone,Vikram Rao,Bengaluru,2,1750,3500
+2021-10-30,Power Bank,Accessories,Meera Joshi,Pune,1,1260,1260
+2021-10-30,Headphones,Headphone,Rahul Mehta,Delhi,2,1970,3940
+2021-10-30,Gaming Laptop,Laptop,Neha Desai,Kolkata,8,65020,520160
+2021-10-30,Smartphone,Cell Phone,Vikram Rao,Bengaluru,3,19450,58350
+2021-10-31,Power Bank,Accessories,Neha Desai,Bengaluru,1,1200,1200
+2021-10-31,Power Bank,Accessories,Ananya Iyer,Pune,3,1160,3480
+2021-10-31,Power Bank,Accessories,Vikram Rao,Delhi,6,1290,7740
+2021-10-31,Laptop,Laptop,Rahul Mehta,Mumbai,3,44240,132720
+2021-11-01,Laptop,Laptop,Neha Desai,Chennai,6,42270,253620
+2021-11-01,Gaming Laptop,Laptop,Aarav Shah,Delhi,8,65240,521920
+2021-11-01,Headphones,Headphone,Karan Singh,Surat,10,1860,18600
+2021-11-01,Headphones,Headphone,Meera Joshi,Mumbai,4,1850,7400
+2021-11-01,Smartphone,Cell Phone,Karan Singh,Delhi,4,16630,66520
+2021-11-02,Headphones,Headphone,Meera Joshi,Jaipur,4,1680,6720
+2021-11-02,Smartphone,Cell Phone,Aarav Shah,Kolkata,3,16650,49950
+2021-11-02,Power Bank,Accessories,Neha Desai,Delhi,3,1320,3960
+2021-11-02,Power Bank,Accessories,Ananya Iyer,Bengaluru,1,1210,1210
+2021-11-03,Smartwatch,Wearable,Meera Joshi,Hyderabad,4,5220,20880
+2021-11-03,Smartphone,Cell Phone,Rahul Mehta,Hyderabad,2,17230,34460
+2021-11-03,Bluetooth Speaker,Headphone,Karan Singh,Pune,10,2510,25100
+2021-11-03,Bluetooth Speaker,Headphone,Meera Joshi,Kolkata,10,2600,26000
+2021-11-04,Bluetooth Speaker,Headphone,Rahul Mehta,Jaipur,2,2310,4620
+2021-11-04,Feature Phone,Cell Phone,Aarav Shah,Jaipur,3,2450,7350
+2021-11-04,Headphones,Headphone,Aarav Shah,Pune,1,1840,1840
+2021-11-04,Smartphone,Cell Phone,Aarav Shah,Hyderabad,2,17980,35960
+2021-11-04,Power Bank,Accessories,Vikram Rao,Chennai,1,1140,1140
+2021-11-04,Laptop,Laptop,Aarav Shah,Hyderabad,1,42810,42810
+2021-11-05,Smartphone,Cell Phone,Priya Patel,Hyderabad,4,19290,77160
+2021-11-05,Headphones,Headphone,Aarav Shah,Surat,4,1780,7120
+2021-11-05,Headphones,Headphone,Meera Joshi,Kolkata,6,1780,10680
+2021-11-06,Gaming Laptop,Laptop,Neha Desai,Mumbai,2,70930,141860
+2021-11-06,Headphones,Headphone,Karan Singh,Jaipur,6,1780,10680
+2021-11-06,Headphones,Headphone,Meera Joshi,Chennai,1,1870,1870
+2021-11-06,Feature Phone,Cell Phone,Neha Desai,Chennai,3,2690,8070
+2021-11-06,Bluetooth Speaker,Headphone,Vikram Rao,Kolkata,2,2640,5280
+2021-11-06,Smartwatch,Wearable,Karan Singh,Surat,8,5440,43520
+2021-11-06,Laptop,Laptop,Meera Joshi,Jaipur,1,44890,44890
+2021-11-07,Headphones,Headphone,Aarav Shah,Ahmedabad,1,1880,1880
+2021-11-07,Bluetooth Speaker,Headphone,Karan Singh,Jaipur,1,2740,2740
+2021-11-07,Tablet,Tablet,Ananya Iyer,Ahmedabad,3,14920,44760
+2021-11-07,Power Bank,Accessories,Meera Joshi,Mumbai,1,1190,1190
+2021-11-07,Smartwatch,Wearable,Karan Singh,Surat,1,5750,5750
+2021-11-07,Headphones,Headphone,Neha Desai,Kolkata,1,1730,1730
+2021-11-09,Smartphone,Cell Phone,Ananya Iyer,Kolkata,2,16670,33340
+2021-11-09,Gaming Laptop,Laptop,Rahul Mehta,Kolkata,2,69650,139300
+2021-11-09,Feature Phone,Cell Phone,Vikram Rao,Chennai,4,2740,10960
+2021-11-09,Headphones,Headphone,Neha Desai,Chennai,1,1930,1930
+2021-11-09,Laptop,Laptop,Karan Singh,Surat,3,40960,122880
+2021-11-09,Headphones,Headphone,Neha Desai,Bengaluru,4,1680,6720
+2021-11-09,Smartphone,Cell Phone,Vikram Rao,Kolkata,2,19210,38420
+2021-11-10,Laptop,Laptop,Meera Joshi,Chennai,2,44390,88780
+2021-11-10,Laptop,Laptop,Aarav Shah,Mumbai,3,44180,132540
+2021-11-10,Wired Earphones,Headphone,Meera Joshi,Mumbai,3,740,2220
+2021-11-11,Bluetooth Speaker,Headphone,Rahul Mehta,Ahmedabad,5,2480,12400
+2021-11-11,Headphones,Headphone,Karan Singh,Delhi,2,1840,3680
+2021-11-11,Feature Phone,Cell Phone,Priya Patel,Pune,3,2450,7350
+2021-11-12,Wired Earphones,Headphone,Karan Singh,Kolkata,1,750,750
+2021-11-12,Feature Phone,Cell Phone,Ananya Iyer,Kolkata,3,2420,7260
+2021-11-13,Wired Earphones,Headphone,Meera Joshi,Delhi,3,710,2130
+2021-11-13,Headphones,Headphone,Neha Desai,Kolkata,6,1690,10140
+2021-11-14,Smartphone,Cell Phone,Karan Singh,Kolkata,1,16870,16870
+2021-11-14,Smartwatch,Wearable,Rahul Mehta,Hyderabad,4,5560,22240
+2021-11-14,Smartphone,Cell Phone,Karan Singh,Surat,3,18340,55020
+2021-11-14,Power Bank,Accessories,Vikram Rao,Delhi,1,1290,1290
+2021-11-14,Gaming Laptop,Laptop,Aarav Shah,Pune,10,61130,611300
+2021-11-14,Feature Phone,Cell Phone,Neha Desai,Chennai,6,2620,15720
+2021-11-14,Headphones,Headphone,Ananya Iyer,Kolkata,6,1820,10920
+2021-11-14,Headphones,Headphone,Vikram Rao,Ahmedabad,1,1830,1830
+2021-11-15,Tablet,Tablet,Ananya Iyer,Chennai,1,16290,16290
+2021-11-15,Smartphone,Cell Phone,Neha Desai,Mumbai,3,18100,54300
+2021-11-15,Smartwatch,Wearable,Vikram Rao,Jaipur,5,5080,25400
+2021-11-16,Smartwatch,Wearable,Vikram Rao,Bengaluru,2,5430,10860
+2021-11-16,Laptop,Laptop,Priya Patel,Hyderabad,4,44420,177680
+2021-11-17,Smartwatch,Wearable,Aarav Shah,Delhi,1,5320,5320
+2021-11-17,Gaming Laptop,Laptop,Aarav Shah,Bengaluru,4,60320,241280
+2021-11-17,Smartphone,Cell Phone,Priya Patel,Pune,6,18110,108660
+2021-11-17,Wired Earphones,Headphone,Rahul Mehta,Jaipur,4,750,3000
+2021-11-18,Smartphone,Cell Phone,Aarav Shah,Bengaluru,3,19350,58050
+2021-11-18,Laptop,Laptop,Priya Patel,Chennai,6,42960,257760
+2021-11-18,Wired Earphones,Headphone,Vikram Rao,Ahmedabad,3,690,2070
+2021-11-19,Smartwatch,Wearable,Priya Patel,Ahmedabad,2,5940,11880
+2021-11-20,Bluetooth Speaker,Headphone,Karan Singh,Hyderabad,5,2440,12200
+2021-11-20,Tablet,Tablet,Karan Singh,Chennai,1,14560,14560
+2021-11-20,Laptop,Laptop,Priya Patel,Pune,2,40810,81620
+2021-11-21,Bluetooth Speaker,Headphone,Aarav Shah,Surat,5,2750,13750
+2021-11-21,Gaming Laptop,Laptop,Priya Patel,Ahmedabad,4,62210,248840
+2021-11-21,Smartwatch,Wearable,Aarav Shah,Ahmedabad,5,5160,25800
+2021-11-21,Tablet,Tablet,Vikram Rao,Jaipur,1,15010,15010
+2021-11-22,Smartphone,Cell Phone,Karan Singh,Hyderabad,1,16680,16680
+2021-11-22,Tablet,Tablet,Meera Joshi,Bengaluru,5,15050,75250
+2021-11-22,Wired Earphones,Headphone,Priya Patel,Chennai,2,690,1380
+2021-11-22,Gaming Laptop,Laptop,Karan Singh,Ahmedabad,2,60130,120260
+2021-11-22,Laptop,Laptop,Rahul Mehta,Chennai,1,40530,40530
+2021-11-23,Tablet,Tablet,Priya Patel,Kolkata,1,14960,14960
+2021-11-23,Headphones,Headphone,Ananya Iyer,Chennai,1,1890,1890
+2021-11-23,Smartwatch,Wearable,Karan Singh,Chennai,3,6010,18030
+2021-11-23,Wired Earphones,Headphone,Vikram Rao,Kolkata,2,720,1440
+2021-11-24,Headphones,Headphone,Meera Joshi,Surat,8,1960,15680
+2021-11-24,Headphones,Headphone,Aarav Shah,Hyderabad,5,1770,8850
+2021-11-24,Laptop,Laptop,Vikram Rao,Ahmedabad,3,44590,133770
+2021-11-24,Wired Earphones,Headphone,Priya Patel,Kolkata,5,750,3750
+2021-11-25,Bluetooth Speaker,Headphone,Vikram Rao,Bengaluru,6,2420,14520
+2021-11-25,Tablet,Tablet,Ananya Iyer,Hyderabad,6,14370,86220
+2021-11-25,Headphones,Headphone,Karan Singh,Delhi,6,1950,11700
+2021-11-25,Headphones,Headphone,Neha Desai,Pune,2,1830,3660
+2021-11-26,Power Bank,Accessories,Aarav Shah,Bengaluru,1,1300,1300
+2021-11-26,Feature Phone,Cell Phone,Priya Patel,Hyderabad,2,2600,5200
+2021-11-26,Laptop,Laptop,Priya Patel,Jaipur,4,43690,174760
+2021-11-26,Bluetooth Speaker,Headphone,Neha Desai,Jaipur,6,2590,15540
+2021-11-26,Power Bank,Accessories,Ananya Iyer,Bengaluru,2,1320,2640
+2021-11-26,Bluetooth Speaker,Headphone,Meera Joshi,Surat,3,2540,7620
+2021-11-27,Power Bank,Accessories,Neha Desai,Kolkata,4,1280,5120
+2021-11-27,Headphones,Headphone,Karan Singh,Kolkata,4,1870,7480
+2021-11-27,Tablet,Tablet,Karan Singh,Mumbai,1,15360,15360
+2021-11-27,Laptop,Laptop,Vikram Rao,Jaipur,6,42290,253740
+2021-11-27,Laptop,Laptop,Ananya Iyer,Hyderabad,3,45100,135300
+2021-11-27,Bluetooth Speaker,Headphone,Ananya Iyer,Delhi,4,2520,10080
+2021-11-28,Headphones,Headphone,Ananya Iyer,Delhi,1,1890,1890
+2021-11-28,Headphones,Headphone,Karan Singh,Ahmedabad,5,1720,8600
+2021-11-28,Smartphone,Cell Phone,Ananya Iyer,Kolkata,2,19530,39060
+2021-11-28,Smartphone,Cell Phone,Priya Patel,Delhi,3,19480,58440
+2021-11-28,Wired Earphones,Headphone,Rahul Mehta,Pune,2,760,1520
+2021-11-29,Smartphone,Cell Phone,Karan Singh,Surat,4,17600,70400
+2021-11-30,Smartwatch,Wearable,Aarav Shah,Surat,1,5760,5760
+2021-11-30,Smartphone,Cell Phone,Rahul Mehta,Bengaluru,2,19720,39440
+2021-11-30,Headphones,Headphone,Meera Joshi,Delhi,2,1770,3540
+2021-11-30,Smartphone,Cell Phone,Priya Patel,Jaipur,6,17230,103380
+2021-12-01,Headphones,Headphone,Aarav Shah,Hyderabad,3,1770,5310
+2021-12-01,Bluetooth Speaker,Headphone,Neha Desai,Surat,1,2420,2420
+2021-12-02,Laptop,Laptop,Ananya Iyer,Hyderabad,3,44990,134970
+2021-12-02,Smartwatch,Wearable,Neha Desai,Kolkata,3,5240,15720
+2021-12-02,Wired Earphones,Headphone,Karan Singh,Mumbai,4,720,2880
+2021-12-02,Gaming Laptop,Laptop,Priya Patel,Surat,1,63400,63400
+2021-12-03,Tablet,Tablet,Priya Patel,Bengaluru,2,14630,29260
+2021-12-03,Bluetooth Speaker,Headphone,Karan Singh,Chennai,4,2360,9440
+2021-12-03,Gaming Laptop,Laptop,Ananya Iyer,Pune,1,60640,60640
+2021-12-04,Smartphone,Cell Phone,Priya Patel,Hyderabad,1,17080,17080
+2021-12-05,Power Bank,Accessories,Rahul Mehta,Hyderabad,3,1170,3510
+2021-12-05,Smartphone,Cell Phone,Aarav Shah,Chennai,10,16790,167900
+2021-12-05,Wired Earphones,Headphone,Rahul Mehta,Bengaluru,3,690,2070
+2021-12-06,Wired Earphones,Headphone,Aarav Shah,Bengaluru,2,710,1420
+2021-12-06,Feature Phone,Cell Phone,Priya Patel,Mumbai,5,2320,11600
+2021-12-06,Power Bank,Accessories,Karan Singh,Ahmedabad,3,1250,3750
+2021-12-06,Bluetooth Speaker,Headphone,Vikram Rao,Delhi,6,2660,15960
+2021-12-07,Power Bank,Accessories,Vikram Rao,Surat,4,1230,4920
+2021-12-07,Power Bank,Accessories,Neha Desai,Chennai,4,1280,5120
+2021-12-07,Headphones,Headphone,Meera Joshi,Pune,5,1810,9050
+2021-12-07,Gaming Laptop,Laptop,Karan Singh,Bengaluru,1,68730,68730
+2021-12-07,Headphones,Headphone,Priya Patel,Chennai,1,1680,1680
+2021-12-08,Headphones,Headphone,Neha Desai,Ahmedabad,3,1940,5820
+2021-12-08,Power Bank,Accessories,Karan Singh,Mumbai,1,1150,1150
+2021-12-08,Wired Earphones,Headphone,Neha Desai,Pune,8,710,5680
+2021-12-08,Headphones,Headphone,Rahul Mehta,Delhi,3,1860,5580
+2021-12-09,Power Bank,Accessories,Vikram Rao,Chennai,5,1290,6450
+2021-12-09,Smartphone,Cell Phone,Neha Desai,Ahmedabad,6,17310,103860
+2021-12-09,Bluetooth Speaker,Headphone,Rahul Mehta,Chennai,2,2440,4880
+2021-12-09,Smartphone,Cell Phone,Priya Patel,Mumbai,5,19310,96550
+2021-12-10,Smartphone,Cell Phone,Meera Joshi,Kolkata,2,17810,35620
+2021-12-10,Bluetooth Speaker,Headphone,Vikram Rao,Delhi,1,2580,2580
+2021-12-10,Smartwatch,Wearable,Vikram Rao,Delhi,3,5320,15960
+2021-12-10,Headphones,Headphone,Aarav Shah,Ahmedabad,3,1710,5130
+2021-12-10,Smartphone,Cell Phone,Vikram Rao,Delhi,1,17780,17780
+2021-12-10,Gaming Laptop,Laptop,Meera Joshi,Ahmedabad,4,63610,254440
+2021-12-10,Feature Phone,Cell Phone,Meera Joshi,Jaipur,3,2700,8100
+2021-12-11,Feature Phone,Cell Phone,Priya Patel,Delhi,6,2600,15600
+2021-12-11,Feature Phone,Cell Phone,Vikram Rao,Jaipur,1,2450,2450
+2021-12-11,Smartphone,Cell Phone,Aarav Shah,Surat,4,16580,66320
+2021-12-12,Tablet,Tablet,Vikram Rao,Surat,2,14990,29980
+2021-12-12,Tablet,Tablet,Rahul Mehta,Chennai,3,14950,44850
+2021-12-12,Bluetooth Speaker,Headphone,Ananya Iyer,Surat,2,2490,4980
+2021-12-12,Smartphone,Cell Phone,Ananya Iyer,Surat,5,18990,94950
+2021-12-12,Smartphone,Cell Phone,Neha Desai,Mumbai,1,19500,19500
+2021-12-12,Laptop,Laptop,Ananya Iyer,Mumbai,1,42120,42120
+2021-12-12,Laptop,Laptop,Aarav Shah,Chennai,8,45250,362000
+2021-12-13,Feature Phone,Cell Phone,Rahul Mehta,Ahmedabad,5,2680,13400
+2021-12-13,Laptop,Laptop,Meera Joshi,Surat,2,45820,91640
+2021-12-13,Headphones,Headphone,Ananya Iyer,Jaipur,3,1670,5010
+2021-12-13,Tablet,Tablet,Vikram Rao,Ahmedabad,2,15630,31260
+2021-12-13,Smartwatch,Wearable,Aarav Shah,Delhi,8,5520,44160
+2021-12-14,Feature Phone,Cell Phone,Vikram Rao,Bengaluru,1,2380,2380
+2021-12-14,Smartwatch,Wearable,Aarav Shah,Chennai,3,5860,17580
+2021-12-14,Laptop,Laptop,Ananya Iyer,Bengaluru,2,43050,86100
+2021-12-14,Tablet,Tablet,Neha Desai,Ahmedabad,2,15770,31540
+2021-12-14,Smartphone,Cell Phone,Neha Desai,Bengaluru,4,17330,69320
+2021-12-15,Tablet,Tablet,Neha Desai,Hyderabad,1,15260,15260
+2021-12-15,Smartwatch,Wearable,Aarav Shah,Pune,5,6000,30000
+2021-12-15,Laptop,Laptop,Meera Joshi,Ahmedabad,1,44050,44050
+2021-12-15,Bluetooth Speaker,Headphone,Rahul Mehta,Mumbai,1,2590,2590
+2021-12-15,Feature Phone,Cell Phone,Priya Patel,Mumbai,2,2300,4600
+2021-12-16,Laptop,Laptop,Ananya Iyer,Ahmedabad,8,43640,349120
+2021-12-16,Headphones,Headphone,Rahul Mehta,Kolkata,2,1810,3620
+2021-12-16,Wired Earphones,Headphone,Karan Singh,Delhi,6,670,4020
+2021-12-16,Smartwatch,Wearable,Rahul Mehta,Chennai,1,5840,5840
+2021-12-17,Headphones,Headphone,Priya Patel,Kolkata,2,1970,3940
+2021-12-18,Smartphone,Cell Phone,Aarav Shah,Kolkata,2,19310,38620
+2021-12-18,Laptop,Laptop,Karan Singh,Bengaluru,3,40350,121050
+2021-12-19,Smartphone,Cell Phone,Ananya Iyer,Hyderabad,5,19400,97000
+2021-12-19,Tablet,Tablet,Ananya Iyer,Pune,2,16140,32280
+2021-12-19,Feature Phone,Cell Phone,Rahul Mehta,Mumbai,1,2540,2540
+2021-12-19,Feature Phone,Cell Phone,Karan Singh,Ahmedabad,6,2580,15480
+2021-12-19,Wired Earphones,Headphone,Vikram Rao,Pune,3,720,2160
+2021-12-19,Smartwatch,Wearable,Priya Patel,Chennai,1,5880,5880
+2021-12-19,Smartwatch,Wearable,Rahul Mehta,Jaipur,5,5710,28550
+2021-12-19,Laptop,Laptop,Neha Desai,Bengaluru,5,39220,196100
+2021-12-20,Headphones,Headphone,Meera Joshi,Delhi,5,1770,8850
+2021-12-20,Wired Earphones,Headphone,Meera Joshi,Bengaluru,3,650,1950
+2021-12-21,Headphones,Headphone,Aarav Shah,Ahmedabad,4,1900,7600
+2021-12-21,Wired Earphones,Headphone,Karan Singh,Mumbai,2,750,1500
+2021-12-21,Wired Earphones,Headphone,Vikram Rao,Chennai,5,740,3700
+2021-12-21,Headphones,Headphone,Neha Desai,Mumbai,4,1960,7840
+2021-12-22,Power Bank,Accessories,Priya Patel,Jaipur,1,1270,1270
+2021-12-22,Laptop,Laptop,Meera Joshi,Chennai,1,45570,45570
+2021-12-22,Smartwatch,Wearable,Vikram Rao,Kolkata,2,6030,12060
+2021-12-22,Wired Earphones,Headphone,Neha Desai,Bengaluru,4,750,3000
+2021-12-22,Wired Earphones,Headphone,Meera Joshi,Chennai,2,750,1500
+2021-12-22,Headphones,Headphone,Karan Singh,Hyderabad,2,1960,3920
+2021-12-23,Wired Earphones,Headphone,Neha Desai,Mumbai,3,680,2040
+2021-12-23,Bluetooth Speaker,Headphone,Ananya Iyer,Jaipur,3,2560,7680
+2021-12-24,Bluetooth Speaker,Headphone,Karan Singh,Ahmedabad,5,2590,12950
+2021-12-24,Headphones,Headphone,Neha Desai,Chennai,5,1700,8500
+2021-12-24,Power Bank,Accessories,Aarav Shah,Chennai,3,1150,3450
+2021-12-25,Wired Earphones,Headphone,Neha Desai,Bengaluru,10,750,7500
+2021-12-25,Wired Earphones,Headphone,Vikram Rao,Mumbai,3,720,2160
+2021-12-25,Tablet,Tablet,Neha Desai,Surat,5,15100,75500
+2021-12-26,Power Bank,Accessories,Rahul Mehta,Kolkata,3,1160,3480
+2021-12-26,Power Bank,Accessories,Aarav Shah,Jaipur,2,1220,2440
+2021-12-26,Headphones,Headphone,Neha Desai,Ahmedabad,2,1970,3940
+2021-12-26,Tablet,Tablet,Rahul Mehta,Delhi,1,15610,15610
+2021-12-26,Wired Earphones,Headphone,Priya Patel,Delhi,4,740,2960
+2021-12-26,Bluetooth Speaker,Headphone,Meera Joshi,Ahmedabad,1,2750,2750
+2021-12-27,Wired Earphones,Headphone,Neha Desai,Jaipur,8,750,6000
+2021-12-27,Smartphone,Cell Phone,Rahul Mehta,Surat,6,18790,112740
+2021-12-27,Power Bank,Accessories,Priya Patel,Mumbai,5,1250,6250
+2021-12-27,Feature Phone,Cell Phone,Rahul Mehta,Delhi,2,2750,5500
+2021-12-27,Smartphone,Cell Phone,Ananya Iyer,Surat,2,18590,37180
+2021-12-28,Smartphone,Cell Phone,Ananya Iyer,Pune,5,17230,86150
+2021-12-28,Power Bank,Accessories,Meera Joshi,Bengaluru,10,1190,11900
+2021-12-28,Wired Earphones,Headphone,Vikram Rao,Ahmedabad,1,650,650
+2021-12-29,Tablet,Tablet,Ananya Iyer,Jaipur,3,15180,45540
+2021-12-29,Smartwatch,Wearable,Aarav Shah,Surat,3,5060,15180
+2021-12-29,Laptop,Laptop,Priya Patel,Chennai,2,41090,82180
+2021-12-30,Smartwatch,Wearable,Rahul Mehta,Surat,2,5270,10540
+2021-12-30,Bluetooth Speaker,Headphone,Karan Singh,Chennai,2,2320,4640
+2021-12-30,Headphones,Headphone,Rahul Mehta,Chennai,5,1670,8350
+2021-12-30,Wired Earphones,Headphone,Rahul Mehta,Hyderabad,6,670,4020
+2021-12-30,Smartwatch,Wearable,Rahul Mehta,Surat,4,6000,24000
+2021-12-30,Headphones,Headphone,Meera Joshi,Hyderabad,8,1840,14720
+2021-12-30,Smartphone,Cell Phone,Priya Patel,Hyderabad,8,16780,134240
+2021-12-30,Smartphone,Cell Phone,Priya Patel,Delhi,6,18470,110820
+2021-12-31,Power Bank,Accessories,Priya Patel,Pune,3,1250,3750
+2021-12-31,Feature Phone,Cell Phone,Ananya Iyer,Pune,4,2690,10760
+2021-12-31,Headphones,Headphone,Neha Desai,Bengaluru,3,1910,5730
+2021-12-31,Smartphone,Cell Phone,Priya Patel,Bengaluru,1,18060,18060
+2021-12-31,Smartwatch,Wearable,Priya Patel,Surat,4,5750,23000
+2021-12-31,Smartphone,Cell Phone,Rahul Mehta,Mumbai,1,18550,18550
+2021-12-31,Feature Phone,Cell Phone,Vikram Rao,Ahmedabad,5,2400,12000
